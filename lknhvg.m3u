@@ -1,0 +1,1459 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="404710" tvg-name="AR: ----- IRAQ -----" group-title="IQ IRAQ" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/iraq.png",AR: ----- IRAQ -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404710.ts
+#EXTINF:-1 tvg-id="404709" tvg-name="AR: ----- LEBANON -----" group-title="LB LEBANON" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/lebanon.png",AR: ----- LEBANON -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404709.ts
+#EXTINF:-1 tvg-id="404708" tvg-name="AR: ----- UNITED ARAB EMIRATES -----" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/united-arabEmirat.png",AR: ----- UNITED ARAB EMIRATES -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404708.ts
+#EXTINF:-1 tvg-id="404707" tvg-name="AR: ----- KUWEIT -----" group-title="KW KUWEIT" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/kuwait.png",AR: ----- KUWEIT -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404707.ts
+#EXTINF:-1 tvg-id="404706" tvg-name="AR: ----- SAUDIA ARABIA -----" group-title="KSA SAUDIA" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/saudi-arabia.png",AR: ----- SAUDIA ARABIA -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404706.ts
+#EXTINF:-1 tvg-id="404705" tvg-name="AR: ----- QATAR -----" group-title="QA QATAR" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/katar.png",AR: ----- QATAR -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404705.ts
+#EXTINF:-1 tvg-id="404703" tvg-name="AR: ----- LIBYA -----" group-title="LY LIBYA" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/libya.png",AR: ----- LIBYA -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404703.ts
+#EXTINF:-1 tvg-id="135947" tvg-name="AR: ----- ARABIC -----" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/arab.png",AR: ----- ARABIC -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/135947.ts
+#EXTINF:-1 tvg-id="179055" tvg-name="MO: ----- MOROCCO -----" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/morocco.png",MO: ----- MOROCCO -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179055.ts
+#EXTINF:-1 tvg-id="179056" tvg-name="TU: ----- TUNISIA -----" group-title="TN TUNISIA" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/tn.png",TU: ----- TUNISIA -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179056.ts
+#EXTINF:-1 tvg-id="179057" tvg-name="ALG: ----- ALGERIA -----" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/alg.png",ALG: ----- ALGERIA -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179057.ts
+#EXTINF:-1 tvg-id="179049" tvg-name="AR: ----- MYHD -----" group-title="AR MY - HD" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/arab.png",AR: ----- MYHD -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179049.ts
+#EXTINF:-1 tvg-id="404704" tvg-name="AR: ----- SUDAN -----" group-title="SU SUDAN" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/sudan.png",AR: ----- SUDAN -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404704.ts
+#EXTINF:-1 tvg-id="139825" tvg-name="AR: ----- SPORT -----" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/arab.png",AR: ----- SPORT -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/139825.ts
+#EXTINF:-1 tvg-id="491580" tvg-name="SHM: PALESTINE AL FALASTENIA" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/PALESTINE-KOFEYA.png",SHM: PALESTINE AL FALASTENIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491580.ts
+#EXTINF:-1 tvg-id="491578" tvg-name="SHM: PALESTINE AWDAH" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/awdah.png",SHM: PALESTINE AWDAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491578.ts
+#EXTINF:-1 tvg-id="491577" tvg-name="SHM: PALESTINE FAJR 1" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/FAJR1.png",SHM: PALESTINE FAJR 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491577.ts
+#EXTINF:-1 tvg-id="491576" tvg-name="SHM: PALESTINE FAJR 2" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/FAJR2.png",SHM: PALESTINE FAJR 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491576.ts
+#EXTINF:-1 tvg-id="491574" tvg-name="SHM: PALESTINE FAJR 4" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/FAJR4.png",SHM: PALESTINE FAJR 4
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491574.ts
+#EXTINF:-1 tvg-id="491573" tvg-name="SHM: PALESTINE FAJR 5" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/FAJR5.png",SHM: PALESTINE FAJR 5
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491573.ts
+#EXTINF:-1 tvg-id="491572" tvg-name="SHM: PALESTINE HALA" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/hala.png",SHM: PALESTINE HALA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491572.ts
+#EXTINF:-1 tvg-id="491571" tvg-name="SHM: PALESTINE HEBROON" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/HEBROON.png",SHM: PALESTINE HEBROON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491571.ts
+#EXTINF:-1 tvg-id="491570" tvg-name="SHM: PALESTINE KOFEYA" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/PALESTINE-KOFEYA.png",SHM: PALESTINE KOFEYA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491570.ts
+#EXTINF:-1 tvg-id="491569" tvg-name="SHM: PALESTINE MAAN TV" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/PALESTINE-MAAN-TV.png",SHM: PALESTINE MAAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491569.ts
+#EXTINF:-1 tvg-id="491568" tvg-name="SHM: PALESTINE MUBASHER" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/PALESTINE-MUBASHER.png",SHM: PALESTINE MUBASHER
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491568.ts
+#EXTINF:-1 tvg-id="491567" tvg-name="SHM: PALESTINE MUSAWA" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/PALESTINE-MUSAWA.png",SHM: PALESTINE MUSAWA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491567.ts
+#EXTINF:-1 tvg-id="491566" tvg-name="SHM: PALESTINE NAGAH NBC" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/USA/NBC.png",SHM: PALESTINE NAGAH NBC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491566.ts
+#EXTINF:-1 tvg-id="491565" tvg-name="SHM: PALESTINE PNN" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/PALESTINE-PNN.png",SHM: PALESTINE PNN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491565.ts
+#EXTINF:-1 tvg-id="491563" tvg-name="SHM: PALESTINE TODAY" group-title="PS PALESTINE" tvg-logo="http://sltv-icon.cms-s.com/logo/Palastine/palastinaToday.png",SHM: PALESTINE TODAY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/491563.ts
+#EXTINF:-1 tvg-id="467137" tvg-name="AR: LANA TV 4K" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/lanaTV.png",AR: LANA TV 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467137.ts
+#EXTINF:-1 tvg-id="467136" tvg-name="AR: NINAR FM" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/ninarFm.png",AR: NINAR FM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467136.ts
+#EXTINF:-1 tvg-id="467135" tvg-name="AR: NOUR AL SHAM TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/nour_el-sham.png",AR: NOUR AL SHAM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467135.ts
+#EXTINF:-1 tvg-id="467134" tvg-name="AR: SYRIAN EDUCATION" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/osyrian_education_tv.png",AR: SYRIAN EDUCATION
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467134.ts
+#EXTINF:-1 tvg-id="467133" tvg-name="AR: SAMA SYRIA BACKUP" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/samaTvba.png",AR: SAMA SYRIA BACKUP
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467133.ts
+#EXTINF:-1 tvg-id="467132" tvg-name="AR: SYRIA DRAMA TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama.png",AR: SYRIA DRAMA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467132.ts
+#EXTINF:-1 tvg-id="467130" tvg-name="AR: SYRIA TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama24.png",AR: SYRIA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467130.ts
+#EXTINF:-1 tvg-id="467129" tvg-name="AR: SYRIANA" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama24.png",AR: SYRIANA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467129.ts
+#EXTINF:-1 tvg-id="467128" tvg-name="AR: MAJD SYRIA" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/majdSyria.png",AR: MAJD SYRIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467128.ts
+#EXTINF:-1 tvg-id="467127" tvg-name="AR: SYRIA DRAMA 24" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama24.png",AR: SYRIA DRAMA 24
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467127.ts
+#EXTINF:-1 tvg-id="467126" tvg-name="AR: SAMA TV HD" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/samaTvba.png",AR: SAMA TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467126.ts
+#EXTINF:-1 tvg-id="467125" tvg-name="AR: SYRIA TV HD" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama.png",AR: SYRIA TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467125.ts
+#EXTINF:-1 tvg-id="467124" tvg-name="AR: SYRIANA TV HD" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama.png",AR: SYRIANA TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467124.ts
+#EXTINF:-1 tvg-id="467123" tvg-name="AR: SUROYO TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/suroyoTv.png",AR: SUROYO TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467123.ts
+#EXTINF:-1 tvg-id="467122" tvg-name="AR: SYRIA DRAMA" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama.png",AR: SYRIA DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467122.ts
+#EXTINF:-1 tvg-id="467121" tvg-name="AR: SYRIA NEWS TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syrian_news_channel.png",AR: SYRIA NEWS TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467121.ts
+#EXTINF:-1 tvg-id="467120" tvg-name="AR: NOUR EL SHAM" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/nour_el-sham.png",AR: NOUR EL SHAM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467120.ts
+#EXTINF:-1 tvg-id="467119" tvg-name="AR: SYRIA SOURYANA" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/souryana-tv-sy.png",AR: SYRIA SOURYANA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467119.ts
+#EXTINF:-1 tvg-id="467118" tvg-name="AR: AL SUMARIA TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/alSumariaTv.png",AR: AL SUMARIA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467118.ts
+#EXTINF:-1 tvg-id="467113" tvg-name="AR: HALAB TODAY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/halab-today-tv-sy.png",AR: HALAB TODAY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467113.ts
+#EXTINF:-1 tvg-id="467111" tvg-name="AR: LANA TV HD" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/lanaTV.png",AR: LANA TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467111.ts
+#EXTINF:-1 tvg-id="467110" tvg-name="AR: LANA TV SYRIA HD" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/lanaTV.png",AR: LANA TV SYRIA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467110.ts
+#EXTINF:-1 tvg-id="467108" tvg-name="AR: SAMA TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/samaTvba.png",AR: SAMA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467108.ts
+#EXTINF:-1 tvg-id="467104" tvg-name="AR: SYRIA EDUCATION" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/osyrian_education_tv.png",AR: SYRIA EDUCATION
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467104.ts
+#EXTINF:-1 tvg-id="467103" tvg-name="AR: SYRIA HD" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama.png",AR: SYRIA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467103.ts
+#EXTINF:-1 tvg-id="467102" tvg-name="AR: SYRIA SATELLITE TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaSatallitTv.png",AR: SYRIA SATELLITE TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467102.ts
+#EXTINF:-1 tvg-id="467098" tvg-name="AR: SYRIAN SATELLITE CHANNEL" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaSatallitTv.png",AR: SYRIAN SATELLITE CHANNEL
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467098.ts
+#EXTINF:-1 tvg-id="467097" tvg-name="AR: SYRIAN TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama.png",AR: SYRIAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467097.ts
+#EXTINF:-1 tvg-id="467096" tvg-name="AR: ZAD TV" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/zadTv.png",AR: ZAD TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/467096.ts
+#EXTINF:-1 tvg-id="149316" tvg-name="AR: SYRIA TV HD - SY" group-title="SY SYRIA" tvg-logo="http://51.158.145.100/picons/logos/syriatv.jpg",AR: SYRIA TV HD - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149316.ts
+#EXTINF:-1 tvg-id="149314" tvg-name="AR: SYRIAN EDUCATION - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/osyrian_education_tv.png",AR: SYRIAN EDUCATION - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149314.ts
+#EXTINF:-1 tvg-id="464746" tvg-name="AR: SYRIA AL HAQIQA - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syria-haqiqa.png",AR: SYRIA AL HAQIQA - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/464746.ts
+#EXTINF:-1 tvg-id="200708" tvg-name="AR: SUBORO TV - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/WIINTERNATIONAL/suboro-tv-sy-lb.png",AR: SUBORO TV - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/200708.ts
+#EXTINF:-1 tvg-id="464745" tvg-name="AR: SYRIA NEWS - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syrian_news_channel.png",AR: SYRIA NEWS - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/464745.ts
+#EXTINF:-1 tvg-id="464744" tvg-name="AR: SOURYANA TV - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/souryana-tv-sy.png",AR: SOURYANA TV - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/464744.ts
+#EXTINF:-1 tvg-id="464743" tvg-name="AR: SYRIA SHAM FM - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/nour_el-sham.png",AR: SYRIA SHAM FM - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/464743.ts
+#EXTINF:-1 tvg-id="464741" tvg-name="AR: AL ALAM SYRIA" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/alAlam.png",AR: AL ALAM SYRIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/464741.ts
+#EXTINF:-1 tvg-id="464740" tvg-name="AR: HALAB TODAY - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/halab-today-tv-sy.png",AR: HALAB TODAY - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/464740.ts
+#EXTINF:-1 tvg-id="464739" tvg-name="AR: NOUR AL SHAM TV - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/nour_el-sham.png",AR: NOUR AL SHAM TV - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/464739.ts
+#EXTINF:-1 tvg-id="30325" tvg-name="AR: SAMA SYRIA" group-title="SY SYRIA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/75/Sama_TV_Logo.png",AR: SAMA SYRIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30325.ts
+#EXTINF:-1 tvg-id="30124" tvg-name="AR: SYRIA DRAMA - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/syriaDrama.png",AR: SYRIA DRAMA - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30124.ts
+#EXTINF:-1 tvg-id="430027" tvg-name="AR: ZAMALEK" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/EGYPT/zamalek.png",AR: ZAMALEK
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/430027.ts
+#EXTINF:-1 tvg-id="alaoula.ma" tvg-name="AR: AL AOULA INTER HD" group-title="MO MOROCCO" tvg-logo="http://51.158.145.100/picons/logos/alaoulainter.png",AR: AL AOULA INTER HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/421.ts
+#EXTINF:-1 tvg-id="1940" tvg-name="AR: 2M MAROC" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/2M_TV_logo.png",AR: 2M MAROC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1940.ts
+#EXTINF:-1 tvg-id="123026" tvg-name="AR: 2M MAROC NATIONAL" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/2M_TV_logo.png",AR: 2M MAROC NATIONAL
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/123026.ts
+#EXTINF:-1 tvg-id="425" tvg-name="AR: MEDI 1 TV" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/medi1.png",AR: MEDI 1 TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/425.ts
+#EXTINF:-1 tvg-id="almaghribia.ma" tvg-name="AR: AL MAGHRIBIA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ALMAGHRIBIA.png",AR: AL MAGHRIBIA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/418.ts
+#EXTINF:-1 tvg-id="2mmaroc.ma" tvg-name="AR: ARRABIA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRABIA.png",AR: ARRABIA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2474.ts
+#EXTINF:-1 tvg-id="424" tvg-name="AR: TAMAZIGHT HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/Tamazight.png",AR: TAMAZIGHT HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/424.ts
+#EXTINF:-1 tvg-id="assadissatv.ma" tvg-name="AR: ASSADISSA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/assadissa.png",AR: ASSADISSA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/422.ts
+#EXTINF:-1 tvg-id="45817" tvg-name="AR: TELE MAROC" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/telemaroc.png",AR: TELE MAROC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/45817.ts
+#EXTINF:-1 tvg-id="423" tvg-name="AR: ARRIADIA MAROC HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRIADIA.png",AR: ARRIADIA MAROC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/423.ts
+#EXTINF:-1 tvg-id="238919" tvg-name="AR: CHADA TV" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/chada.png",AR: CHADA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/238919.ts
+#EXTINF:-1 tvg-id="239397" tvg-name="AR:  AL ONS TV" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALONSTV.png",AR:  AL ONS TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/239397.ts
+#EXTINF:-1 tvg-id="238017" tvg-name="AR: M24" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/m24.png",AR: M24
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/238017.ts
+#EXTINF:-1 tvg-id="291999" tvg-name="AR: AL AOULA LAAYOUN HD" group-title="MO MOROCCO" tvg-logo="http://51.158.145.100/picons/logos/laayoune.png",AR: AL AOULA LAAYOUN HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/291999.ts
+#EXTINF:-1 tvg-id="almaghribia.ma" tvg-name="AR: AL MAGHRIBIA (HEVC)" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ALMAGHRIBIA.png",AR: AL MAGHRIBIA (HEVC)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/252078.ts
+#EXTINF:-1 tvg-id="arrabia.ma" tvg-name="AR: ARRABIAA (HEVC)" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRABIA.png",AR: ARRABIAA (HEVC)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/252079.ts
+#EXTINF:-1 tvg-id="252080" tvg-name="AR: ARRYADIA LIVE (HEVC)" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRIADIA.png",AR: ARRYADIA LIVE (HEVC)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/252080.ts
+#EXTINF:-1 tvg-id="assadissatv.ma" tvg-name="AR: ASSADISSA (HEVC)" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/assadissa.png",AR: ASSADISSA (HEVC)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/252081.ts
+#EXTINF:-1 tvg-id="252082" tvg-name="AR: AFLAM 7" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ASSABIA.png",AR: AFLAM 7
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/252082.ts
+#EXTINF:-1 tvg-id="medi1tv.ma" tvg-name="AR: MEDI TV (HEVC)" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/medi1.png",AR: MEDI TV (HEVC)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/252083.ts
+#EXTINF:-1 tvg-id="252084" tvg-name="AR: TAMAZIGHT (HEVC)" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/Tamazight.png",AR: TAMAZIGHT (HEVC)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/252084.ts
+#EXTINF:-1 tvg-id="515798" tvg-name="MO: TAMAZIGHT MAROC HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/Tamazight.png",MO: TAMAZIGHT MAROC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515798.ts
+#EXTINF:-1 tvg-id="515797" tvg-name="MO: ASSADISSA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/assadissa.png",MO: ASSADISSA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515797.ts
+#EXTINF:-1 tvg-id="621750" tvg-name="SY: ALIKHBARIA SYRIA" group-title="SY SYRIA" tvg-logo="",SY: ALIKHBARIA SYRIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/621750.ts
+#EXTINF:-1 tvg-id="515796" tvg-name="MO: ARRYADIA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRIADIA.png",MO: ARRYADIA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515796.ts
+#EXTINF:-1 tvg-id="515795" tvg-name="MO: ARRABIAA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRABIA.png",MO: ARRABIAA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515795.ts
+#EXTINF:-1 tvg-id="515794" tvg-name="MO: MEDI 1 TV TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/medi1.png",MO: MEDI 1 TV TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515794.ts
+#EXTINF:-1 tvg-id="515793" tvg-name="MO: AL MAGHRIBIA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ALMAGHRIBIA.png",MO: AL MAGHRIBIA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515793.ts
+#EXTINF:-1 tvg-id="515792" tvg-name="MO: TELE MAROC HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/telemaroc.png",MO: TELE MAROC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515792.ts
+#EXTINF:-1 tvg-id="515791" tvg-name="MO: AL ONS TV" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALONSTV.png",MO: AL ONS TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515791.ts
+#EXTINF:-1 tvg-id="515790" tvg-name="MO: AL AOULA LAYOUNE HD" group-title="MO MOROCCO" tvg-logo="http://51.158.145.100/picons/logos/laayoune.png",MO: AL AOULA LAYOUNE HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515790.ts
+#EXTINF:-1 tvg-id="515789" tvg-name="MO: AFLAM TV 7 MAROC" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ASSABIA.png",MO: AFLAM TV 7 MAROC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515789.ts
+#EXTINF:-1 tvg-id="515788" tvg-name="MO: 2M LIVE TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/2M_TV_logo.png",MO: 2M LIVE TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515788.ts
+#EXTINF:-1 tvg-id="515787" tvg-name="MO: AL AOULA MAROC HD" group-title="MO MOROCCO" tvg-logo="http://51.158.145.100/picons/logos/laayoune.png",MO: AL AOULA MAROC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515787.ts
+#EXTINF:-1 tvg-id="515786" tvg-name="MO: CHADA TV" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/chada.png",MO: CHADA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515786.ts
+#EXTINF:-1 tvg-id="515784" tvg-name="MO: M24 TV HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/m24.png",MO: M24 TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515784.ts
+#EXTINF:-1 tvg-id="515783" tvg-name="MO: MBC 5" group-title="MO MOROCCO" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc-5-ae.png",MO: MBC 5
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515783.ts
+#EXTINF:-1 tvg-id="515782" tvg-name="MO: AL AOULA MAROC TNT" group-title="MO MOROCCO" tvg-logo="http://51.158.145.100/picons/logos/laayoune.png",MO: AL AOULA MAROC TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515782.ts
+#EXTINF:-1 tvg-id="515781" tvg-name="MO: 2M MAROC HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/2M_TV_logo.png",MO: 2M MAROC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515781.ts
+#EXTINF:-1 tvg-id="515780" tvg-name="MO: MEDI 1 TV HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/medi1.png",MO: MEDI 1 TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515780.ts
+#EXTINF:-1 tvg-id="515779" tvg-name="MO: AL MAGHRIBIA TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ALMAGHRIBIA.png",MO: AL MAGHRIBIA TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515779.ts
+#EXTINF:-1 tvg-id="515778" tvg-name="MO: ARRABIAA TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRABIA.png",MO: ARRABIAA TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515778.ts
+#EXTINF:-1 tvg-id="515777" tvg-name="MO: ASSADISSA TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/assadissa.png",MO: ASSADISSA TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515777.ts
+#EXTINF:-1 tvg-id="515776" tvg-name="MO: ARRYADIA TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRIADIA.png",MO: ARRYADIA TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515776.ts
+#EXTINF:-1 tvg-id="515775" tvg-name="MO: TAMAZIGHT MAROC TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/Tamazight.png",MO: TAMAZIGHT MAROC TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515775.ts
+#EXTINF:-1 tvg-id="515774" tvg-name="MO: AL AOULA LAYOUNE TNT" group-title="MO MOROCCO" tvg-logo="http://51.158.145.100/picons/logos/laayoune.png",MO: AL AOULA LAYOUNE TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515774.ts
+#EXTINF:-1 tvg-id="515773" tvg-name="MO: TELE MAROC TNT" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/telemaroc.png",MO: TELE MAROC TNT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/515773.ts
+#EXTINF:-1 tvg-id="tunisia1.tn" tvg-name="AR: TUNISIA 1 FHD" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/ww/watania_tn_1.png",AR: TUNISIA 1 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/243400.ts
+#EXTINF:-1 tvg-id="135127" tvg-name="AR: TUNISIA NAT 1" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/ww/watania_tn_1.png",AR: TUNISIA NAT 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/135127.ts
+#EXTINF:-1 tvg-id="445" tvg-name="AR: TUNISIA NAT 2" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/ww/watania_tn_2.png",AR: TUNISIA NAT 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/445.ts
+#EXTINF:-1 tvg-id="683898" tvg-name="AR: WATANIA SPORT" group-title="TN TUNISIA" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM89zuDygQNwlh0evLcv_NR_9ZWaDa5DBQCw&s",AR: WATANIA SPORT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/683898.ts
+#EXTINF:-1 tvg-id="hannibaltv.tn" tvg-name="AR: ELHIWAR ETTOUNSI TV" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/ee/elhiwar_ettounsi_tv_tn.png",AR: ELHIWAR ETTOUNSI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3815.ts
+#EXTINF:-1 tvg-id="13237" tvg-name="AR: TUNISNA" group-title="TN TUNISIA" tvg-logo="http://sltv-icon.cms-s.com/logo/TUNISIA/tunisna.png",AR: TUNISNA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13237.ts
+#EXTINF:-1 tvg-id="30376" tvg-name="AR: ATTESSIA" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/aa/atessia_tv_tn.png",AR: ATTESSIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30376.ts
+#EXTINF:-1 tvg-id="hannibaltv.tn" tvg-name="AR: HANNIBAL TV" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/hh/hannibal_tv.png",AR: HANNIBAL TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/444.ts
+#EXTINF:-1 tvg-id="nessma.tn" tvg-name="AR: NESSMA TV" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nessma_tv_tn.png",AR: NESSMA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/533.ts
+#EXTINF:-1 tvg-id="187521" tvg-name="AR: CARTHAGE +" group-title="TN TUNISIA" tvg-logo="http://sltv-icon.cms-s.com/logo/TUNISIA/Carthage-1.png",AR: CARTHAGE +
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/187521.ts
+#EXTINF:-1 tvg-id="130865" tvg-name="AR: AL JANOUBIA" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/aa/al_janoubiya_tv_tn.png",AR: AL JANOUBIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/130865.ts
+#EXTINF:-1 tvg-id="130867" tvg-name="AR: TELVZA TV" group-title="TN TUNISIA" tvg-logo="http://sltv-icon.cms-s.com/logo/TUNISIA/telvza-tv.png",AR: TELVZA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/130867.ts
+#EXTINF:-1 tvg-id="2475" tvg-name="AR: ZAYTOONA" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/zz/zitouna_tv_tn.png",AR: ZAYTOONA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2475.ts
+#EXTINF:-1 tvg-id="14384" tvg-name="AR: AL MUSTAKILLAH TV" group-title="TN TUNISIA" tvg-logo="http://sltv-icon.cms-s.com/logo/NEWS-FACTUAL/ALMUSTAKILLAHTV.png",AR: AL MUSTAKILLAH TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14384.ts
+#EXTINF:-1 tvg-id="187523" tvg-name="AR: AL INSEN TV" group-title="TN TUNISIA" tvg-logo="https://www.lyngsat.com/logo/tv/aa/al_insan_tv_tn.png",AR: AL INSEN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/187523.ts
+#EXTINF:-1 tvg-id="209452" tvg-name="AR: SAHEL TV HD" group-title="TN TUNISIA" tvg-logo="https://mobiletv.mobibase.com/html/logo/hd/channel_ld_747.png",AR: SAHEL TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/209452.ts
+#EXTINF:-1 tvg-id="389717" tvg-name="AR: AL HIWAR HD" group-title="TN TUNISIA" tvg-logo="http://sltv-icon.cms-s.com/logo/TUNISIA/al-hiwar.png",AR: AL HIWAR HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/389717.ts
+#EXTINF:-1 tvg-id="296469" tvg-name="AR: MOSAIQUE FM LIVE" group-title="TN TUNISIA" tvg-logo="http://upload.wikimedia.org/wikipedia/fr/2/26/Mosaique_fm_logo.png",AR: MOSAIQUE FM LIVE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/296469.ts
+#EXTINF:-1 tvg-id="194541" tvg-name="AR: PROGRAMME NATIONAL (ENTV)" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/p/programmenational.png",AR: PROGRAMME NATIONAL (ENTV)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/194541.ts
+#EXTINF:-1 tvg-id="177326" tvg-name="AR: EL HEDDAF TV" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/e/elheddaftv.png",AR: EL HEDDAF TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/177326.ts
+#EXTINF:-1 tvg-id="1139" tvg-name="AR: CANAL ALGERIE" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/c/canalalgerie.png",AR: CANAL ALGERIE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1139.ts
+#EXTINF:-1 tvg-id="421874" tvg-name="AR: CANAL ALGERIE 2 HD" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/canalAlgeria2.png",AR: CANAL ALGERIE 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/421874.ts
+#EXTINF:-1 tvg-id="1138" tvg-name="AR: ALGERIE 3" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/a/algerie3.png",AR: ALGERIE 3
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1138.ts
+#EXTINF:-1 tvg-id="1190" tvg-name="AR: ECHOUROUK TV" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/e/echorouktv.png",AR: ECHOUROUK TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1190.ts
+#EXTINF:-1 tvg-id="14381" tvg-name="AR: ECHOUROUK NEWS" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/ECHOUROUK-NEWS.png",AR: ECHOUROUK NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14381.ts
+#EXTINF:-1 tvg-id="303034" tvg-name="AR: TV 6 HD" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/t/tv6algerie.jpg",AR: TV 6 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/303034.ts
+#EXTINF:-1 tvg-id="13240" tvg-name="AR: TV6" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/t/tv6algerie.jpg",AR: TV6
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13240.ts
+#EXTINF:-1 tvg-id="303035" tvg-name="AR: TV 7 EL MAARIFA" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/tv7-elMaarifa.png",AR: TV 7 EL MAARIFA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/303035.ts
+#EXTINF:-1 tvg-id="303040" tvg-name="AR: TV 8 EDHAKIRA HD" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/tv8-edharika.png",AR: TV 8 EDHAKIRA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/303040.ts
+#EXTINF:-1 tvg-id="2767" tvg-name="AR: TV TAMAZIGHT" group-title="DZ ALGERIA" tvg-logo="http://51.158.145.100/picons/logos/tamazight.png",AR: TV TAMAZIGHT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2767.ts
+#EXTINF:-1 tvg-id="30350" tvg-name="AR: NUMIDIA" group-title="DZ ALGERIA" tvg-logo="http://51.158.145.100/picons/logos/NUMIDIA-.jpg",AR: NUMIDIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30350.ts
+#EXTINF:-1 tvg-id="449004" tvg-name="AR: SAMIRA TV" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/samiraTV.png",AR: SAMIRA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/449004.ts
+#EXTINF:-1 tvg-id="454131" tvg-name="AR: AL24 NEWS" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/al24news.png",AR: AL24 NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/454131.ts
+#EXTINF:-1 tvg-id="5993" tvg-name="AR: ETIHAD TV" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/etihadtv.jpg",AR: ETIHAD TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5993.ts
+#EXTINF:-1 tvg-id="6030" tvg-name="AR: BAHIA TV" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/BAHIATV.png",AR: BAHIA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/6030.ts
+#EXTINF:-1 tvg-id="6055" tvg-name="AR: ENNAHAR TV" group-title="DZ ALGERIA" tvg-logo="http://51.158.145.100/picons/logos/ennahartv.png",AR: ENNAHAR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/6055.ts
+#EXTINF:-1 tvg-id="14386" tvg-name="AR: EL FADJR TV DZ" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/EL%20FADJR%20TV%20DZ.png",AR: EL FADJR TV DZ
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14386.ts
+#EXTINF:-1 tvg-id="2515" tvg-name="AR: BERBERE TELEVISION" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/BERBERETV.png",AR: BERBERE TELEVISION
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2515.ts
+#EXTINF:-1 tvg-id="289875" tvg-name="AR: NABAA TV" group-title="AR NEWS" tvg-logo="http://51.158.145.100/picons/logos/alnabaa.png",AR: NABAA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/289875.ts
+#EXTINF:-1 tvg-id="mbc1en.ae" tvg-name="AR: VIP MBC 1 FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbc1.png",AR: VIP MBC 1 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94600.ts
+#EXTINF:-1 tvg-id="mbc2.ae" tvg-name="AR: VIP MBC 2 FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbc2.png",AR: VIP MBC 2 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94599.ts
+#EXTINF:-1 tvg-id="mbc3.ae" tvg-name="AR: VIP MBC 3 FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbc3.png",AR: VIP MBC 3 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94598.ts
+#EXTINF:-1 tvg-id="mbc4.sa" tvg-name="AR: VIP MBC 4 FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbc4.png",AR: VIP MBC 4 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94597.ts
+#EXTINF:-1 tvg-id="mbc5.ae" tvg-name="AR: VIP MBC 5 FHD" group-title="UAE EMIRATES" tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/4/48/Mbc5.webp/168px-Mbc5.webp.png",AR: VIP MBC 5 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295233.ts
+#EXTINF:-1 tvg-id="mbcdrama.ae" tvg-name="AR: VIP MBC DRAMA FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbcdrama.png",AR: VIP MBC DRAMA FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295231.ts
+#EXTINF:-1 tvg-id="mbcdramaplus.ae" tvg-name="AR: VIP MBC+ DRAMA FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/MBC-DRAMA-PLUS.jpg",AR: VIP MBC+ DRAMA FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94601.ts
+#EXTINF:-1 tvg-id="mbcmax.ae" tvg-name="AR: VIP MBC MAX FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbcmax.png",AR: VIP MBC MAX FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94596.ts
+#EXTINF:-1 tvg-id="mbcaction.sa" tvg-name="AR: VIP MBC ACTION FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbcaction.png",AR: VIP MBC ACTION FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94603.ts
+#EXTINF:-1 tvg-id="mbcbollywood.sa" tvg-name="AR: VIP MBC BOLLYWOOD FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbcbollywood.png",AR: VIP MBC BOLLYWOOD FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94602.ts
+#EXTINF:-1 tvg-id="295232" tvg-name="AR: VIP MBC PERSIA FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/MBC-PERSIA.png",AR: VIP MBC PERSIA FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295232.ts
+#EXTINF:-1 tvg-id="mbcvariety.ae" tvg-name="AR: VIP MBC VARIETY FHD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/MBC-VARIETY-HD.jpg",AR: VIP MBC VARIETY FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94595.ts
+#EXTINF:-1 tvg-id="mbc1en.ae" tvg-name="AR: MBC 1" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_1.png",AR: MBC 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2098.ts
+#EXTINF:-1 tvg-id="mbc2.ae" tvg-name="AR: MBC 2" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_2.png",AR: MBC 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/448.ts
+#EXTINF:-1 tvg-id="mbc3.ae" tvg-name="AR: MBC 3" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_3.png",AR: MBC 3
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/449.ts
+#EXTINF:-1 tvg-id="mbc4.sa" tvg-name="AR: MBC 4" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_4.png",AR: MBC 4
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/450.ts
+#EXTINF:-1 tvg-id="mbc5.ae" tvg-name="AR: MBC 5" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc-5-ae.png",AR: MBC 5
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/209444.ts
+#EXTINF:-1 tvg-id="mbcdrama.ae" tvg-name="AR: MBC DRAMA" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_drama.png",AR: MBC DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/454.ts
+#EXTINF:-1 tvg-id="mbcbollywood.sa" tvg-name="AR: MBC BOLLYWOOD" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_bollywood.png",AR: MBC BOLLYWOOD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/446.ts
+#EXTINF:-1 tvg-id="mbcmasr.eg" tvg-name="AR: MBC MASR" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/mbcmasr.png",AR: MBC MASR
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3686.ts
+#EXTINF:-1 tvg-id="mbcmax.ae" tvg-name="AR: MBC MAX" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/mbcmax.png",AR: MBC MAX
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13218.ts
+#EXTINF:-1 tvg-id="cbcdrama.eg" tvg-name="AR: CBC DRAMA" group-title="EG EGYPT" tvg-logo="https://sltv-icon.cms-s.com/logo/canada25/CBC HALIFAX.png",AR: CBC DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/196283.ts
+#EXTINF:-1 tvg-id="iqra.sa" tvg-name="AR: IQRAA" group-title="AR RELIGIOUS" tvg-logo="https://www.lyngsat.com/logo/tv/ii/iqraa_kw.png",AR: IQRAA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/196284.ts
+#EXTINF:-1 tvg-id="mbcmasr2.eg" tvg-name="AR: MBC MASR 2" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/mbcmasr2.png",AR: MBC MASR 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3687.ts
+#EXTINF:-1 tvg-id="rotanaaflam.eg" tvg-name="AR: ROTANA AFLAM HD" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/rotanaaflamplus.jpg",AR: ROTANA AFLAM HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133375.ts
+#EXTINF:-1 tvg-id="133371" tvg-name="AR: ROTANA +HD" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/ROTANA-MASRIYA.jpeg",AR: ROTANA +HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133371.ts
+#EXTINF:-1 tvg-id="rotanacinema.eg" tvg-name="AR: ROTANA CINEMA" group-title="AR MOVIES" tvg-logo="https://www.lyngsat.com/logo/tv/rr/rotana_cinema.png",AR: ROTANA CINEMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/375.ts
+#EXTINF:-1 tvg-id="rotanacinema.eg" tvg-name="AR: ROTANA CINEMA KSA" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/rotanacinemaksa.png",AR: ROTANA CINEMA KSA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1206.ts
+#EXTINF:-1 tvg-id="368622" tvg-name="AR: ROTANA DRAMA HD" group-title="AR MOVIES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/rotanaDrama.jpg",AR: ROTANA DRAMA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/368622.ts
+#EXTINF:-1 tvg-id="368621" tvg-name="AR: ROTANA COMEDY HD" group-title="AR MOVIES" tvg-logo="https://media.elcinema.com/tvguide/1358_1.png",AR: ROTANA COMEDY HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/368621.ts
+#EXTINF:-1 tvg-id="133376" tvg-name="AR: LBC HD" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/LBC-SAT.jpeg",AR: LBC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133376.ts
+#EXTINF:-1 tvg-id="298084" tvg-name="AR: LBC 2 HD" group-title="LB LEBANON" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/lbc2.png",AR: LBC 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/298084.ts
+#EXTINF:-1 tvg-id="408" tvg-name="AR: LBC SAT" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/LBC-SAT.jpeg",AR: LBC SAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/408.ts
+#EXTINF:-1 tvg-id="298085" tvg-name="AR: LBC INTERNATIONAL HD" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/LBC-INTERNATIONAL.jpeg",AR: LBC INTERNATIONAL HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/298085.ts
+#EXTINF:-1 tvg-id="209629" tvg-name="AR: ONE LEBANON TV" group-title="LB LEBANON" tvg-logo="https://www.lyngsat.com/logo/tv/aa/aone-tv.png",AR: ONE LEBANON TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/209629.ts
+#EXTINF:-1 tvg-id="209630" tvg-name="AR: TEL LEBANON" group-title="LB LEBANON" tvg-logo="https://www.lyngsat.com/logo/tv/tt/tele_liban_lb.png",AR: TEL LEBANON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/209630.ts
+#EXTINF:-1 tvg-id="6032" tvg-name="AR: MTV LEBANON" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/mtvlebanon.png",AR: MTV LEBANON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/6032.ts
+#EXTINF:-1 tvg-id="209631" tvg-name="AR: MTV LEBANON HD" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/mtvlebanon.png",AR: MTV LEBANON HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/209631.ts
+#EXTINF:-1 tvg-id="6031" tvg-name="AR: LDC LEBANON" group-title="LB LEBANON" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/LDC_logo_new.png/310px-LDC_logo_new.png",AR: LDC LEBANON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/6031.ts
+#EXTINF:-1 tvg-id="1185" tvg-name="AR: OTV LEBANON" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/OTV-LEBANON.png",AR: OTV LEBANON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1185.ts
+#EXTINF:-1 tvg-id="128300" tvg-name="AR: AL MAYADEEN TV" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/al_mayadeen.png",AR: AL MAYADEEN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/128300.ts
+#EXTINF:-1 tvg-id="30102" tvg-name="AR: FUTURE TV" group-title="LB LEBANON" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/futureTV.png",AR: FUTURE TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30102.ts
+#EXTINF:-1 tvg-id="197191" tvg-name="AR: MBC IRAQ" group-title="IQ IRAQ" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc-iraq-ae-iq.png",AR: MBC IRAQ
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/197191.ts
+#EXTINF:-1 tvg-id="3967" tvg-name="AR: AL JADEED" group-title="LB LEBANON" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALJADEED.png",AR: AL JADEED
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3967.ts
+#EXTINF:-1 tvg-id="5986" tvg-name="AR: SAT 7 KIDS" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/sat7plus.png",AR: SAT 7 KIDS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5986.ts
+#EXTINF:-1 tvg-id="5987" tvg-name="AR: SAT 7 ARABIC" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/sat7.png",AR: SAT 7 ARABIC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5987.ts
+#EXTINF:-1 tvg-id="artaflam1.sa" tvg-name="AR: ART AFLAM 1" group-title="AR MOVIES" tvg-logo="https://www.lyngsat.com/logo/tv/aa/art_aflam_1.png",AR: ART AFLAM 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2121.ts
+#EXTINF:-1 tvg-id="artaflam2.sa" tvg-name="AR: ART AFLAM 2" group-title="AR MOVIES" tvg-logo="https://www.lyngsat.com/logo/tv/aa/art_aflam_2.png",AR: ART AFLAM 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2122.ts
+#EXTINF:-1 tvg-id="artcinema.sa" tvg-name="AR: ART CINEMA" group-title="AR MOVIES" tvg-logo="https://www.lyngsat.com/logo/tv/aa/art_cinema.png",AR: ART CINEMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30101.ts
+#EXTINF:-1 tvg-id="hekayat.sa" tvg-name="AR: ART HEKAYAT" group-title="AR MOVIES" tvg-logo="https://www.lyngsat.com/logo/tv/aa/art_hekayat.png",AR: ART HEKAYAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2124.ts
+#EXTINF:-1 tvg-id="hekayat2.sa" tvg-name="AR: ART HEKAYAT 2" group-title="AR MOVIES" tvg-logo="https://www.lyngsat.com/logo/tv/aa/art_hekayat_2.png",AR: ART HEKAYAT 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2125.ts
+#EXTINF:-1 tvg-id="262133" tvg-name="AR: AL HAYAT EGYPT" group-title="EG EGYPT" tvg-logo="https://www.lyngsat.com/logo/tv/aa/alhayah_eg.png",AR: AL HAYAT EGYPT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/262133.ts
+#EXTINF:-1 tvg-id="262134" tvg-name="AR: AL HAYAT MUSALSALAT" group-title="EG EGYPT" tvg-logo="https://www.lyngsat.com/logo/tv/aa/alhayah_eg_series.png",AR: AL HAYAT MUSALSALAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/262134.ts
+#EXTINF:-1 tvg-id="nilelife.eg" tvg-name="AR: NILE LIFE" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/NILE-LIVE.png",AR: NILE LIFE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3692.ts
+#EXTINF:-1 tvg-id="niledrama.eg" tvg-name="AR: NILE DRAMA" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/NILE-DRAMA.png",AR: NILE DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3691.ts
+#EXTINF:-1 tvg-id="nilecomedy.eg" tvg-name="AR: NILE COMEDY" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/NILE-COMEDY.png",AR: NILE COMEDY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3689.ts
+#EXTINF:-1 tvg-id="nilecinema.eg" tvg-name="AR: NILE CINEMA" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/NILE-CINEMA.jpg",AR: NILE CINEMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3688.ts
+#EXTINF:-1 tvg-id="139543" tvg-name="AR: NILE CULTURE" group-title="EG EGYPT" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nile_culture_eg.png",AR: NILE CULTURE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/139543.ts
+#EXTINF:-1 tvg-id="cairodrama.eg" tvg-name="AR: CAIRO DRAMA" group-title="EG EGYPT" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cairo_drama_eg.png",AR: CAIRO DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/409.ts
+#EXTINF:-1 tvg-id="703161" tvg-name="AR: CTV" group-title="EG EGYPT" tvg-logo="https://www.ctvchannel.tv/favicon.png",AR: CTV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/703161.ts
+#EXTINF:-1 tvg-id="cbc.eg" tvg-name="AR: CBC" group-title="EG EGYPT" tvg-logo="https://sltv-icon.cms-s.com/logo/canada25/CBC HALIFAX.png",AR: CBC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30273.ts
+#EXTINF:-1 tvg-id="2495" tvg-name="AR: CBC EXTRA" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/CBC-EXTRA.jpeg",AR: CBC EXTRA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2495.ts
+#EXTINF:-1 tvg-id="alhayat.eg" tvg-name="AR: AL HAYAT" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/alhayat.png",AR: AL HAYAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30084.ts
+#EXTINF:-1 tvg-id="1179" tvg-name="AR: MELODY CLASSIC" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/MELODY-CLASSIC.jpeg",AR: MELODY CLASSIC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1179.ts
+#EXTINF:-1 tvg-id="181763" tvg-name="AR: MAZZIKA" group-title="UAE EMIRATES" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mazzika.png",AR: MAZZIKA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/181763.ts
+#EXTINF:-1 tvg-id="128301" tvg-name="AR: MEKAMELEEN TV" group-title="AR OTHER ARABIC" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mekameleen_tv_eg.png",AR: MEKAMELEEN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/128301.ts
+#EXTINF:-1 tvg-id="30069" tvg-name="AR: CIMA TV" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/CIMATV.png",AR: CIMA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30069.ts
+#EXTINF:-1 tvg-id="jordantv.jo" tvg-name="AR: JORDAN TV" group-title="AR OTHER ARABIC" tvg-logo="https://www.lyngsat.com/logo/tv/jj/jordan-tv-jo.png",AR: JORDAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2479.ts
+#EXTINF:-1 tvg-id="panoramadrama.eg" tvg-name="AR: PANORAMA DRAMA 2" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/PANORAMA-DRAMA-2.png",AR: PANORAMA DRAMA 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3680.ts
+#EXTINF:-1 tvg-id="3678" tvg-name="AR: PANORAMA FILM" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/PANORAMA-FILM.jpg",AR: PANORAMA FILM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3678.ts
+#EXTINF:-1 tvg-id="471859" tvg-name="AR: PANORAMA FOOD" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/panoramaFood.png",AR: PANORAMA FOOD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/471859.ts
+#EXTINF:-1 tvg-id="200834" tvg-name="AR: AGHAPY TV" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/AGHAPYTV.png",AR: AGHAPY TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/200834.ts
+#EXTINF:-1 tvg-id="200833" tvg-name="AR: MIRACLE CHANNEL EGYPT" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/miraclechannel.png",AR: MIRACLE CHANNEL EGYPT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/200833.ts
+#EXTINF:-1 tvg-id="abudhabidrama.ae" tvg-name="AR: ABU DHABI DRAMA" group-title="AR MOVIES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ABUDHABIDRAMAHD.png",AR: ABU DHABI DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13229.ts
+#EXTINF:-1 tvg-id="saudi1.sa" tvg-name="AR: SAUDI 1" group-title="KSA SAUDIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/SaudiTV.png",AR: SAUDI 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162580.ts
+#EXTINF:-1 tvg-id="385" tvg-name="AR: SAUDI 24" group-title="KSA SAUDIA" tvg-logo="https://www.lyngsat.com/logo/tv/ss/saudi-24-anti-terrorism-sa.png",AR: SAUDI 24
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/385.ts
+#EXTINF:-1 tvg-id="dubaitvhd.ae" tvg-name="AR: DUBAI TV" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/UAE/dubaitv.png",AR: DUBAI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30098.ts
+#EXTINF:-1 tvg-id="dubaione.ae" tvg-name="AR: DUBAI ONE" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/UAE/dubaitv.png",AR: DUBAI ONE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30076.ts
+#EXTINF:-1 tvg-id="1187" tvg-name="AR: SHARQIYA NEWS" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/sharjahTV.png",AR: SHARQIYA NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1187.ts
+#EXTINF:-1 tvg-id="samadubai.ae" tvg-name="AR: SAMA DUBAI" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/samadubai.png",AR: SAMA DUBAI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/598.ts
+#EXTINF:-1 tvg-id="abudhabi.ae" tvg-name="AR: ABU DHABI TV" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ABUDHABITVHD.png",AR: ABU DHABI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30099.ts
+#EXTINF:-1 tvg-id="599" tvg-name="AR: NOOR DUBAI" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/noordubai.png",AR: NOOR DUBAI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/599.ts
+#EXTINF:-1 tvg-id="qatartv.qa" tvg-name="AR: QATAR TV" group-title="QA QATAR" tvg-logo="http://51.158.145.100/picons/logos/qatartvhd.png",AR: QATAR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5578.ts
+#EXTINF:-1 tvg-id="493182" tvg-name="AR: AL JAZEERA SATELLITE CHANNEL HD" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Aljazeera.png",AR: AL JAZEERA SATELLITE CHANNEL HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/493182.ts
+#EXTINF:-1 tvg-id="aljazeeraenglish.qa" tvg-name="AR: AL JAZEERA SATELLITE CHANNEL FHD" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Aljazeera.png",AR: AL JAZEERA SATELLITE CHANNEL FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3356.ts
+#EXTINF:-1 tvg-id="aljazeeraenglish.qa" tvg-name="AR: AL JAZEERA ENGLISH" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Aljazeera.png",AR: AL JAZEERA ENGLISH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5371.ts
+#EXTINF:-1 tvg-id="498416" tvg-name="AR: AL ARABI HD" group-title="AR NEWS" tvg-logo="https://www.arabisklondon.com/wp-content/uploads/2021/10/unnamed-13-e1633175694536.jpg",AR: AL ARABI HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/498416.ts
+#EXTINF:-1 tvg-id="alarabiyahd.sa" tvg-name="AR: AL ARABIYA" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/al_arabia.png",AR: AL ARABIYA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/46831.ts
+#EXTINF:-1 tvg-id="495697" tvg-name="AR: AL ARABIYA BUSINESS HD" group-title="AR NEWS" tvg-logo="https://yt3.googleusercontent.com/dSVPHSnnNce0Z8Oez7oKkpYBopVaNN5iMQ-7OjvLaJWJUzZhONzmb176jLGAPfyvvps3Asnbjw=s900-c-k-c0x00ffffff-no-rj",AR: AL ARABIYA BUSINESS HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/495697.ts
+#EXTINF:-1 tvg-id="5570" tvg-name="AR: SKY NEWS ARABIA" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ZaDstv/sky%20News.png",AR: SKY NEWS ARABIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5570.ts
+#EXTINF:-1 tvg-id="bbcarabic.sa" tvg-name="AR: BBC ARABIC" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/bbc_arabic.png",AR: BBC ARABIC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5568.ts
+#EXTINF:-1 tvg-id="5567" tvg-name="AR: FRANCE 24 ARABIC" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/FRANCE/FRANCE24.png",AR: FRANCE 24 ARABIC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/5567.ts
+#EXTINF:-1 tvg-id="3628" tvg-name="AR: TRT ARABI HD" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/turkey/trt_arapca_tr.png",AR: TRT ARABI HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3628.ts
+#EXTINF:-1 tvg-id="30303" tvg-name="AR: RT NEWS" group-title="AR NEWS" tvg-logo="http://51.158.145.100/picons/logos/rt.png",AR: RT NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30303.ts
+#EXTINF:-1 tvg-id="aljazeeramubasher.qa" tvg-name="AR: AL JAZEERA MUBASHER" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Aljazeera.png",AR: AL JAZEERA MUBASHER
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/417.ts
+#EXTINF:-1 tvg-id="aljazeeradocumentary.qa" tvg-name="AR: AL JAZEERA DOCUMENTARY" group-title="QA QATAR" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Aljazeera.png",AR: AL JAZEERA DOCUMENTARY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3355.ts
+#EXTINF:-1 tvg-id="296136" tvg-name="AR: RT ARABIC HD" group-title="AR NEWS" tvg-logo="http://51.158.145.100/picons/logos/rt.png",AR: RT ARABIC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/296136.ts
+#EXTINF:-1 tvg-id="toyouraljannah.jo" tvg-name="AR: TOYOR JANNAH" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/TOYOR-AL-JANEH.png",AR: TOYOR JANNAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3683.ts
+#EXTINF:-1 tvg-id="jordansports.jo" tvg-name="AR: JORDAN SPORT TV" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/jordansport.jpg",AR: JORDAN SPORT TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1195.ts
+#EXTINF:-1 tvg-id="alroyatv.jo" tvg-name="AR: ROYA TV" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/roya.png",AR: ROYA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/6033.ts
+#EXTINF:-1 tvg-id="8655" tvg-name="AR: AL RAI TV" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/alraitv.png",AR: AL RAI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8655.ts
+#EXTINF:-1 tvg-id="13235" tvg-name="AR: AL SUMARIA" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/alsumaria.png",AR: AL SUMARIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13235.ts
+#EXTINF:-1 tvg-id="674468" tvg-name="AR: ALTAGHIER TV" group-title="IQ IRAQ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c1/%D8%B4%D8%B9%D8%A7%D8%B1_%D9%82%D9%86%D8%A7%D8%A9_%D8%A7%D9%84%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1.png",AR: ALTAGHIER TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/674468.ts
+#EXTINF:-1 tvg-id="674467" tvg-name="AR: DIJLAH TV" group-title="IQ IRAQ" tvg-logo="https://mir-s3-cdn-cf.behance.net/projects/404/76dfd374305561.Y3JvcCwxMzgwLDEwODAsMjk3LDA.jpg",AR: DIJLAH TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/674467.ts
+#EXTINF:-1 tvg-id="30332" tvg-name="AR: ELSHARQ" group-title="KSA SAUDIA" tvg-logo="http://51.158.145.100/picons/logos/EL-SHARQ.jpg",AR: ELSHARQ
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30332.ts
+#EXTINF:-1 tvg-id="31423" tvg-name="AR: SAMARRA TV" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/samarra.jpg",AR: SAMARRA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/31423.ts
+#EXTINF:-1 tvg-id="1167" tvg-name="AR: ZEE ALWAN" group-title="AR MOVIES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Zee_Aflam.png",AR: ZEE ALWAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1167.ts
+#EXTINF:-1 tvg-id="404714" tvg-name="AR: NOBEL TV" group-title="QA QATAR" tvg-logo="http://sltv-icon.cms-s.com/logo/QATAR/nobelTv.png",AR: NOBEL TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404714.ts
+#EXTINF:-1 tvg-id="404711" tvg-name="AR: QATAR 2 TV" group-title="QA QATAR" tvg-logo="http://51.158.145.100/picons/logos/qatar2.png",AR: QATAR 2 TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/404711.ts
+#EXTINF:-1 tvg-id="392467" tvg-name="AR: SHAHID ADVENTURE 1" group-title="AR MOVIES" tvg-logo="http://sltv-icon.cms-s.com/logo/franceT-220x132/adventure.png",AR: SHAHID ADVENTURE 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/392467.ts
+#EXTINF:-1 tvg-id="392461" tvg-name="AR: SHAHID AFLAM" group-title="AR MOVIES" tvg-logo="https://shahid.mbc.net/mediaObject/06e1a853-795b-4b01-b1fd-baed5df7969c?height=auto&width=288&croppingPoint=&version=1&type=webp",AR: SHAHID AFLAM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/392461.ts
+#EXTINF:-1 tvg-id="149223" tvg-name="AR: YEMEN TV" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/yementv.png",AR: YEMEN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149223.ts
+#EXTINF:-1 tvg-id="2466" tvg-name="AR: EL SHARQ" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ELSHARQ.png",AR: EL SHARQ
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2466.ts
+#EXTINF:-1 tvg-id="2480" tvg-name="AR: CARTOON NETWORK ARABIA" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/cartoonnetworkarabia.png",AR: CARTOON NETWORK ARABIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2480.ts
+#EXTINF:-1 tvg-id="alresalah.sa" tvg-name="AR: AL RESALA" group-title="AR RELIGIOUS" tvg-logo="https://www.alresalah.net/wp-content/themes/bridge-child/images/logo.png",AR: AL RESALA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378.ts
+#EXTINF:-1 tvg-id="268269" tvg-name="AR: SAUDI THIKRAYET TV / 22" group-title="KSA SAUDIA" tvg-logo="http://51.158.145.100/picons/logos/saudi24.jpeg",AR: SAUDI THIKRAYET TV / 22
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/268269.ts
+#EXTINF:-1 tvg-id="saudiquran.sa" tvg-name="AR: SAUDI QURAN" group-title="AR RELIGIOUS" tvg-logo="http://51.158.145.100/picons/logos/saudiquran.png",AR: SAUDI QURAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3681.ts
+#EXTINF:-1 tvg-id="sunnah.sa" tvg-name="AR: SAUDI SUNNAH" group-title="AR RELIGIOUS" tvg-logo="http://51.158.145.100/picons/logos/saudisunnah.png",AR: SAUDI SUNNAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14387.ts
+#EXTINF:-1 tvg-id="30122" tvg-name="AR: AL RASHEED" group-title="KSA SAUDIA" tvg-logo="http://51.158.145.100/picons/logos/alrasheedtv.jpg",AR: AL RASHEED
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30122.ts
+#EXTINF:-1 tvg-id="30107" tvg-name="AR: TV CORAN" group-title="AR RELIGIOUS" tvg-logo="http://51.158.145.100/picons/logos/tvcoran.png",AR: TV CORAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30107.ts
+#EXTINF:-1 tvg-id="1165" tvg-name="AR: ALAAN TV" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALAANTVLEBANON.png",AR: ALAAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1165.ts
+#EXTINF:-1 tvg-id="8615" tvg-name="AR: AL MANAR" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALMANAR.png",AR: AL MANAR
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8615.ts
+#EXTINF:-1 tvg-id="401" tvg-name="AR: SAFA TV" group-title="AR RELIGIOUS" tvg-logo="http://51.158.145.100/picons/logos/SAFA-TV.jpg",AR: SAFA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/401.ts
+#EXTINF:-1 tvg-id="almajd.sa" tvg-name="AR: MAJD TV" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/AL-MAJD-TV.jpg",AR: MAJD TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149354.ts
+#EXTINF:-1 tvg-id="149690" tvg-name="AR: AL MAJD HADITH" group-title="AR RELIGIOUS" tvg-logo="https://www.lyngsat.com/logo/tv/aa/al_majd_sa_al_hadeeth.png",AR: AL MAJD HADITH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149690.ts
+#EXTINF:-1 tvg-id="14382" tvg-name="AR: BEUR TV" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/BEURTV.png",AR: BEUR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14382.ts
+#EXTINF:-1 tvg-id="nbn.lb" tvg-name="AR: NBN LEBANON" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/nbnlebanon.jpg",AR: NBN LEBANON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13230.ts
+#EXTINF:-1 tvg-id="baraem.qa" tvg-name="AR: BARAEM TV" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/baraem.png",AR: BARAEM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94391.ts
+#EXTINF:-1 tvg-id="toyorbaby.jo" tvg-name="AR: TOYOR BABY" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/TOYOR-BABY.jpeg",AR: TOYOR BABY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30312.ts
+#EXTINF:-1 tvg-id="30324" tvg-name="AR: WANASAH" group-title="KSA SAUDIA" tvg-logo="http://51.158.145.100/picons/logos/wanasah.png",AR: WANASAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30324.ts
+#EXTINF:-1 tvg-id="57308" tvg-name="AR: ASIA TV" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/asiatv.jpg",AR: ASIA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/57308.ts
+#EXTINF:-1 tvg-id="30389" tvg-name="AR: EL BILAD TV" group-title="DZ ALGERIA" tvg-logo="http://51.158.145.100/picons/logos/elbilad.jpg",AR: EL BILAD TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30389.ts
+#EXTINF:-1 tvg-id="30087" tvg-name="AR: IFILM ARAB" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/ifilmarabic.png",AR: IFILM ARAB
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30087.ts
+#EXTINF:-1 tvg-id="spacetoon.sa" tvg-name="AR: SPACETOON" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/SPACE-TOON-1.png",AR: SPACETOON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30118.ts
+#EXTINF:-1 tvg-id="345474" tvg-name="AR: IMAM ALI TV" group-title="LB LEBANON" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/imam-ali.png",AR: IMAM ALI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/345474.ts
+#EXTINF:-1 tvg-id="345473" tvg-name="AR: AL AQILA TV" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALAQILA.png",AR: AL AQILA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/345473.ts
+#EXTINF:-1 tvg-id="345472" tvg-name="AR: AL ANWAR" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/AlAnwar.png",AR: AL ANWAR
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/345472.ts
+#EXTINF:-1 tvg-id="52946" tvg-name="AR: AL TANASUH TV LIBYA" group-title="LY LIBYA" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/TANASOH.png",AR: AL TANASUH TV LIBYA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/52946.ts
+#EXTINF:-1 tvg-id="142424" tvg-name="AR: LIBYA CHANNEL" group-title="LY LIBYA" tvg-logo="http://51.158.145.100/picons/logos/LIBYA-ALJAMAHIRIA.jpg",AR: LIBYA CHANNEL
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/142424.ts
+#EXTINF:-1 tvg-id="57309" tvg-name="AR: NOORSAT" group-title="LB LEBANON" tvg-logo="http://51.158.145.100/picons/logos/noorsatt.png",AR: NOORSAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/57309.ts
+#EXTINF:-1 tvg-id="omantv.sa" tvg-name="AR: OMAN TV" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/omantv.png",AR: OMAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30377.ts
+#EXTINF:-1 tvg-id="94593" tvg-name="AR: VIP MY CINEMA HD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/my-cinema.png",AR: VIP MY CINEMA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94593.ts
+#EXTINF:-1 tvg-id="94586" tvg-name="AR: VIP MY FOX ACTION HD" group-title="AR MY - HD" tvg-logo="https://www.pngfind.com/pngs/m/608-6087575_fox-action-movies-logo-hd-png-download.png",AR: VIP MY FOX ACTION HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94586.ts
+#EXTINF:-1 tvg-id="132312" tvg-name="AR: BEIN BOOMERANG HD" group-title="AR KIDS" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINBOOMERANG.png",AR: BEIN BOOMERANG HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132312.ts
+#EXTINF:-1 tvg-id="133834" tvg-name="AR: VIP BEIN SERIES 1 HD" group-title="AR MOVIES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/bein_series_1_tv_channel.png",AR: VIP BEIN SERIES 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133834.ts
+#EXTINF:-1 tvg-id="alekhbariya.sa" tvg-name="AR: AL EKHBARIA" group-title="AR NEWS" tvg-logo="http://51.158.145.100/picons/logos/alekhbaria.png",AR: AL EKHBARIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149497.ts
+#EXTINF:-1 tvg-id="149474" tvg-name="AR: AL ESHRAQ TV" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALESHRAQTV.png",AR: AL ESHRAQ TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149474.ts
+#EXTINF:-1 tvg-id="149419" tvg-name="AR: VIP BEIN SERIES 2 HD" group-title="AR MOVIES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/bein_series_2_tv_channel.png",AR: VIP BEIN SERIES 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149419.ts
+#EXTINF:-1 tvg-id="149464" tvg-name="AR: AL QAMAR" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/AL-QAMAR.png",AR: AL QAMAR
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149464.ts
+#EXTINF:-1 tvg-id="149457" tvg-name="AR: AL TALEAA TV" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/AL-TALEAA-TV.jpeg",AR: AL TALEAA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149457.ts
+#EXTINF:-1 tvg-id="149434" tvg-name="AR: ALMASA" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/almasar.png",AR: ALMASA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149434.ts
+#EXTINF:-1 tvg-id="149427" tvg-name="AR: AL ARABIYA AL HADATH HD" group-title="AR NEWS" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/al_arabia.png",AR: AL ARABIYA AL HADATH HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149427.ts
+#EXTINF:-1 tvg-id="149414" tvg-name="AR: CIMA ALIBABA" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/CIMA-ALIBABA.jpg",AR: CIMA ALIBABA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149414.ts
+#EXTINF:-1 tvg-id="dmc.eg" tvg-name="AR: DMC" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/DMC.png",AR: DMC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149406.ts
+#EXTINF:-1 tvg-id="dmcdrama.eg" tvg-name="AR: DMC DRAMA" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/DMCDRAMA.png",AR: DMC DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149405.ts
+#EXTINF:-1 tvg-id="149401" tvg-name="AR: TIME SPORT HD" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/TIME-SPORT.jpg",AR: TIME SPORT HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149401.ts
+#EXTINF:-1 tvg-id="149399" tvg-name="AR: DUA CHANNEL" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/duachannel.png",AR: DUA CHANNEL
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149399.ts
+#EXTINF:-1 tvg-id="dubairacing.ae" tvg-name="AR: DUBAI RACING" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/dubaiRacing.png",AR: DUBAI RACING
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295235.ts
+#EXTINF:-1 tvg-id="dubairacing.ae" tvg-name="AR: DUBAI RACING 2" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/UAE/DUBAI%20RACING2.png",AR: DUBAI RACING 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149524.ts
+#EXTINF:-1 tvg-id="149523" tvg-name="AR: DUBAI RACING 3" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/UAE/DUBAIRACING3.png",AR: DUBAI RACING 3
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149523.ts
+#EXTINF:-1 tvg-id="dubaisports1.ae" tvg-name="AR: DUBAI SPORTS 1" group-title="AR SPORT" tvg-logo="http://51.158.145.100/picons/logos/dubaisport1.png",AR: DUBAI SPORTS 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149398.ts
+#EXTINF:-1 tvg-id="dubaisports2.ae" tvg-name="AR: DUBAI SPORTS 2" group-title="AR SPORT" tvg-logo="http://51.158.145.100/picons/logos/dubaisport2.png",AR: DUBAI SPORTS 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295234.ts
+#EXTINF:-1 tvg-id="dubaisports2.ae" tvg-name="AR: DUBAI SPORTS 3" group-title="AR SPORT" tvg-logo="http://51.158.145.100/picons/logos/dubaisports3.png",AR: DUBAI SPORTS 3
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30062.ts
+#EXTINF:-1 tvg-id="dubaizaman.ae" tvg-name="AR: DUBAI ZAMAN" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/UAE/dubaizaman.png",AR: DUBAI ZAMAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149520.ts
+#EXTINF:-1 tvg-id="149396" tvg-name="AR: EL DJAZAIRIA TV" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/el_djazairN1.png",AR: EL DJAZAIRIA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149396.ts
+#EXTINF:-1 tvg-id="330618" tvg-name="AR: ALGERIE 4" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/a/algerie4.png",AR: ALGERIE 4
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/330618.ts
+#EXTINF:-1 tvg-id="149395" tvg-name="AR: EL HAYAT TV ALGERIE" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/ALGERIA/ALHAYATTVALGERIE.png",AR: EL HAYAT TV ALGERIE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149395.ts
+#EXTINF:-1 tvg-id="210640" tvg-name="AR: SALAM TV HD" group-title="AR MOVIES" tvg-logo="https://i.pinimg.com/236x/39/04/40/3904401709720c4629318ed977e86fec.jpg",AR: SALAM TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/210640.ts
+#EXTINF:-1 tvg-id="149379" tvg-name="AR: IRAQIA KURD" group-title="IQ IRAQ" tvg-logo="https://www.lyngsat.com/logo/tv/ii/imn-kurdish-iq.png",AR: IRAQIA KURD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149379.ts
+#EXTINF:-1 tvg-id="149371" tvg-name="AR: KARAMEESH" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/karameesh.jpg",AR: KARAMEESH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149371.ts
+#EXTINF:-1 tvg-id="149370" tvg-name="AR: KARBALA TV" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/karbalatv.png",AR: KARBALA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149370.ts
+#EXTINF:-1 tvg-id="149367" tvg-name="AR: LANA TV - SY" group-title="SY SYRIA" tvg-logo="http://sltv-icon.cms-s.com/logo/SYRIA/lanaTV.png",AR: LANA TV - SY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149367.ts
+#EXTINF:-1 tvg-id="149365" tvg-name="AR: LIBYA AL AHRAR HD" group-title="LY LIBYA" tvg-logo="http://51.158.145.100/picons/logos/libyaalahrartv.png",AR: LIBYA AL AHRAR HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149365.ts
+#EXTINF:-1 tvg-id="149364" tvg-name="AR: LIBYA 218" group-title="LY LIBYA" tvg-logo="http://51.158.145.100/picons/logos/LIBYA-218-NEWS.jpg",AR: LIBYA 218
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149364.ts
+#EXTINF:-1 tvg-id="149363" tvg-name="AR: LIBYA ALHADATH" group-title="LY LIBYA" tvg-logo="http://51.158.145.100/picons/logos/LIBYA-AL-HADATH.png",AR: LIBYA ALHADATH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149363.ts
+#EXTINF:-1 tvg-id="149361" tvg-name="AR: LIBYA EL WATAN" group-title="LY LIBYA" tvg-logo="http://51.158.145.100/picons/logos/LIBYA-ELWATAN.jpg",AR: LIBYA EL WATAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149361.ts
+#EXTINF:-1 tvg-id="149346" tvg-name="AR: MICKEY TV" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/MICKEY-CHANNEL.png",AR: MICKEY TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149346.ts
+#EXTINF:-1 tvg-id="149312" tvg-name="AR: TAHA" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/TAHA.jpeg",AR: TAHA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149312.ts
+#EXTINF:-1 tvg-id="149304" tvg-name="AR: ARRYADIA HD" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ARRIADIA.png",AR: ARRYADIA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149304.ts
+#EXTINF:-1 tvg-id="149303" tvg-name="AR: SADA ELBALAD" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/06ef6375e3444a289f0384bb0b51ec64.jpg",AR: SADA ELBALAD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149303.ts
+#EXTINF:-1 tvg-id="149701" tvg-name="AR: AL SHARQIYA HD" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/alsharqiya.png",AR: AL SHARQIYA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149701.ts
+#EXTINF:-1 tvg-id="149681" tvg-name="AR: ON E HD" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/ON-E.jpg",AR: ON E HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149681.ts
+#EXTINF:-1 tvg-id="nationalgeographicabudhabi.ae" tvg-name="AR: ABU DHABI NAT GEO" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/abu-dhabi-nat-geo.png",AR: ABU DHABI NAT GEO
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162588.ts
+#EXTINF:-1 tvg-id="162586" tvg-name="AR: AJMAN TV" group-title="UAE EMIRATES" tvg-logo="https://yt3.ggpht.com/a/AGF-l7_YhC6ELssPWhyLXBEAGp-NxDvVtGYNhPM4kQ=s288-c-k-c0xffffffff-no-rj-mo",AR: AJMAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162586.ts
+#EXTINF:-1 tvg-id="162561" tvg-name="AR: AL AYAM TV" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/AL-AYAM-TV.png",AR: AL AYAM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162561.ts
+#EXTINF:-1 tvg-id="162587" tvg-name="AR: AL EMARAT TV" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Al-Emarat.png",AR: AL EMARAT TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162587.ts
+#EXTINF:-1 tvg-id="162577" tvg-name="AR: EL WATANIA TV" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ELWATANIATV.png",AR: EL WATANIA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162577.ts
+#EXTINF:-1 tvg-id="162573" tvg-name="AR: SBC HD" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/sbc-saudia.jpeg",AR: SBC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162573.ts
+#EXTINF:-1 tvg-id="389455" tvg-name="AR: SHARJAH TV" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/sharjahTV.png",AR: SHARJAH TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/389455.ts
+#EXTINF:-1 tvg-id="nationalgeographicabudhabi.ae" tvg-name="AR: NATIONAL GEO ABU DHABI HD" group-title="UAE EMIRATES" tvg-logo="http://51.158.145.100/picons/logos/abudhabinatgeo.png",AR: NATIONAL GEO ABU DHABI HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/224505.ts
+#EXTINF:-1 tvg-id="discoveryscience.sa" tvg-name="AR: MYHD DISCOVERY SC HD" group-title="AR MY - HD" tvg-logo="http://sltv-icon.cms-s.com/logo/turkeyT/discovery_science.png",AR: MYHD DISCOVERY SC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179041.ts
+#EXTINF:-1 tvg-id="179036" tvg-name="AR: MYHD FIX FOXI" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/ff/fix_foxi_tv_de.png",AR: MYHD FIX FOXI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179036.ts
+#EXTINF:-1 tvg-id="179032" tvg-name="AR: MYHD FOX LIFE HD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/ff/fox-life-us.png",AR: MYHD FOX LIFE HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179032.ts
+#EXTINF:-1 tvg-id="179031" tvg-name="AR: MYHD LAAB W JADD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/ll/laab-wa-jad.png",AR: MYHD LAAB W JADD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179031.ts
+#EXTINF:-1 tvg-id="179028" tvg-name="AR: MYHD GULLI ARABIC" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/gg/gulli-bil-arabie.png",AR: MYHD GULLI ARABIC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179028.ts
+#EXTINF:-1 tvg-id="179027" tvg-name="AR: MYHD MBC ACTION" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_action.png",AR: MYHD MBC ACTION
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179027.ts
+#EXTINF:-1 tvg-id="mbcbollywood.sa" tvg-name="AR: MYHD MBC BOLLYWOOD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_bollywood.png",AR: MYHD MBC BOLLYWOOD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179026.ts
+#EXTINF:-1 tvg-id="179025" tvg-name="AR: MYHD MBC DRAMA HD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_drama.png",AR: MYHD MBC DRAMA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179025.ts
+#EXTINF:-1 tvg-id="179024" tvg-name="AR: MYHD MBC DRAMA PLUS" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc-drama-plus-ae.png",AR: MYHD MBC DRAMA PLUS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179024.ts
+#EXTINF:-1 tvg-id="179023" tvg-name="AR: MBC MASR DRAMA" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc-maser-drama-sa.png",AR: MBC MASR DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179023.ts
+#EXTINF:-1 tvg-id="179022" tvg-name="AR: MYHD MBC MASR 2" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_masr_2.png",AR: MYHD MBC MASR 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179022.ts
+#EXTINF:-1 tvg-id="179021" tvg-name="AR: MYHD MBC MAX" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_max.png",AR: MYHD MBC MAX
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179021.ts
+#EXTINF:-1 tvg-id="179020" tvg-name="AR: MYHD MBC PLUS VARIETY" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc-variety-plus-ae.png",AR: MYHD MBC PLUS VARIETY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179020.ts
+#EXTINF:-1 tvg-id="mbc1en.ae" tvg-name="AR: MYHD MBC1 HD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_1.png",AR: MYHD MBC1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179019.ts
+#EXTINF:-1 tvg-id="179018" tvg-name="AR: MYHD MBC2 HD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_2.png",AR: MYHD MBC2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179018.ts
+#EXTINF:-1 tvg-id="179017" tvg-name="AR: MYHD MBC3 HD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_3.png",AR: MYHD MBC3 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179017.ts
+#EXTINF:-1 tvg-id="179016" tvg-name="AR: MYHD MBC4 HD" group-title="AR MY - HD" tvg-logo="https://www.lyngsat.com/logo/tv/mm/mbc_ae_4.png",AR: MYHD MBC4 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/179016.ts
+#EXTINF:-1 tvg-id="621749" tvg-name="AR: AL HADATH" group-title="AR OTHER ARABIC" tvg-logo="",AR: AL HADATH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/621749.ts
+#EXTINF:-1 tvg-id="235578" tvg-name="AR: NOORSAT ALSHABAB" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/noorsatt.png",AR: NOORSAT ALSHABAB
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/235578.ts
+#EXTINF:-1 tvg-id="235579" tvg-name="AR: NOORSAT ALSHARIK" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/noorsatt.png",AR: NOORSAT ALSHARIK
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/235579.ts
+#EXTINF:-1 tvg-id="235581" tvg-name="AR: NOORSAT MARIAM" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/noorsatt.png",AR: NOORSAT MARIAM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/235581.ts
+#EXTINF:-1 tvg-id="243916" tvg-name="AR: NOOR TV" group-title="AR RELIGIOUS" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/noor4k.png",AR: NOOR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/243916.ts
+#EXTINF:-1 tvg-id="243982" tvg-name="AR: ALGERIE 5" group-title="DZ ALGERIA" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/a/algerie5.png",AR: ALGERIE 5
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/243982.ts
+#EXTINF:-1 tvg-id="243988" tvg-name="AR: AL AOULA LAAYOUNE" group-title="MO MOROCCO" tvg-logo="http://sltv-icon.cms-s.com/logo/MOROCCO/ALOULA.png",AR: AL AOULA LAAYOUNE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/243988.ts
+#EXTINF:-1 tvg-id="244005" tvg-name="AR: AL ARABY 2 HD" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALARABYHD.png",AR: AL ARABY 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244005.ts
+#EXTINF:-1 tvg-id="244006" tvg-name="AR: IRAQIA NEWS" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/iraqianews.png",AR: IRAQIA NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244006.ts
+#EXTINF:-1 tvg-id="244007" tvg-name="AR: AL MASRIYAH" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/almasriyah.png",AR: AL MASRIYAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244007.ts
+#EXTINF:-1 tvg-id="244057" tvg-name="AR: THE KINGDOM (AL MALAKOOT SAT)" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/almalakootsatthekingdomsat.png",AR: THE KINGDOM (AL MALAKOOT SAT)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244057.ts
+#EXTINF:-1 tvg-id="244090" tvg-name="AR:  AFAQ TV" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/AFAQ.png",AR:  AFAQ TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244090.ts
+#EXTINF:-1 tvg-id="244094" tvg-name="AR:  ALGHADEER" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALGHADEER.png",AR:  ALGHADEER
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244094.ts
+#EXTINF:-1 tvg-id="244101" tvg-name="AR: AL KAWTHAR" group-title="IQ IRAQ" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALKAWTHAR.png",AR: AL KAWTHAR
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244101.ts
+#EXTINF:-1 tvg-id="244103" tvg-name="AR:  AL KOFIYA" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/alkofiya.jpg",AR:  AL KOFIYA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244103.ts
+#EXTINF:-1 tvg-id="244104" tvg-name="AR: AL IMAN TV" group-title="IQ IRAQ" tvg-logo="http://51.158.145.100/picons/logos/IMAN-TV.png",AR: AL IMAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244104.ts
+#EXTINF:-1 tvg-id="703163" tvg-name="AR: ISHTAR TV" group-title="IQ IRAQ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/75/IshtarTVlogo.png",AR: ISHTAR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/703163.ts
+#EXTINF:-1 tvg-id="244106" tvg-name="AR: YEMEN SHABAB" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/yemenshabab.jpeg",AR: YEMEN SHABAB
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244106.ts
+#EXTINF:-1 tvg-id="244107" tvg-name="AR: SUHAIL TV" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/suhailtv.jpeg",AR: SUHAIL TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244107.ts
+#EXTINF:-1 tvg-id="244108" tvg-name="AR:  AL MASAR TV AL OULA" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALMASSAR.png",AR:  AL MASAR TV AL OULA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244108.ts
+#EXTINF:-1 tvg-id="244109" tvg-name="AR: AL MAAREF" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALMAAREF.png",AR: AL MAAREF
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244109.ts
+#EXTINF:-1 tvg-id="244110" tvg-name="AR: AL SHAREIA" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/al-shareiaTv.png",AR: AL SHAREIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244110.ts
+#EXTINF:-1 tvg-id="244112" tvg-name="AR: THAQALAYN TV" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/althaqalyn.jpg",AR: THAQALAYN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244112.ts
+#EXTINF:-1 tvg-id="244122" tvg-name="AR: TV 5 MONDE MAGHREB-ORIENT" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/tv5mondemaghreborienthd.png",AR: TV 5 MONDE MAGHREB-ORIENT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244122.ts
+#EXTINF:-1 tvg-id="244124" tvg-name="AR: AL SIRAT TV" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/AL-SIRAT.jpg",AR: AL SIRAT TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244124.ts
+#EXTINF:-1 tvg-id="244128" tvg-name="AR:  AL QANAT 9" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALQANAT.png",AR:  AL QANAT 9
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244128.ts
+#EXTINF:-1 tvg-id="244132" tvg-name="AR: WTV (AL WASAT TV)" group-title="AR OTHER ARABIC" tvg-logo="http://51.158.145.100/picons/logos/LIBYA-AL-WASAT.jpg",AR: WTV (AL WASAT TV)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244132.ts
+#EXTINF:-1 tvg-id="244151" tvg-name="AR: AL NAEEM TV" group-title="AR OTHER ARABIC" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/ALNAEEM.png",AR: AL NAEEM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/244151.ts
+#EXTINF:-1 tvg-id="jeemtv.qa" tvg-name="AR: BEIN JEEM" group-title="AR KIDS" tvg-logo="https://banner2.cleanpng.com/20180622/uza/kisspng-jeem-tv-satellite-television-television-channel-be-5b2cbf8c46a1e7.1778688315296592762893.jpg",AR: BEIN JEEM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/250302.ts
+#EXTINF:-1 tvg-id="babytv.qa" tvg-name="AR: BEIN BABY" group-title="AR KIDS" tvg-logo="http://sltv-icon.cms-s.com/logo/germanynew/baby_tv.png",AR: BEIN BABY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/250303.ts
+#EXTINF:-1 tvg-id="250304" tvg-name="AR: ATFAL & MAWAHEB" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/ATFAL-MAWAHEB.jpeg",AR: ATFAL & MAWAHEB
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/250304.ts
+#EXTINF:-1 tvg-id="268270" tvg-name="AR: ROTANA KIDS" group-title="AR KIDS" tvg-logo="http://51.158.145.100/picons/logos/ROTANA-KIDS-HD.jpg",AR: ROTANA KIDS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/268270.ts
+#EXTINF:-1 tvg-id="275227" tvg-name="AR: SUDAN DAVA" group-title="SU SUDAN" tvg-logo="http://51.158.145.100/picons/logos/sudan.png",AR: SUDAN DAVA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/275227.ts
+#EXTINF:-1 tvg-id="275225" tvg-name="AR: SUDAN CHINGUIT TV" group-title="SU SUDAN" tvg-logo="https://www.lyngsat.com/logo/tv/cc/chinghuit_tv_mr.png",AR: SUDAN CHINGUIT TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/275225.ts
+#EXTINF:-1 tvg-id="275219" tvg-name="AR: SUDAN ASHOROOQ" group-title="SU SUDAN" tvg-logo="http://51.158.145.100/picons/logos/ashorooqtv.png",AR: SUDAN ASHOROOQ
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/275219.ts
+#EXTINF:-1 tvg-id="275271" tvg-name="AR: SUDAN KHARTOUM TV" group-title="SU SUDAN" tvg-logo="https://www.lyngsat.com/logo/tv/kk/khartoum_tv_sd.png",AR: SUDAN KHARTOUM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/275271.ts
+#EXTINF:-1 tvg-id="289850" tvg-name="AR: ZEE AFLAM" group-title="UAE EMIRATES" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/Zee_Aflam.png",AR: ZEE AFLAM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/289850.ts
+#EXTINF:-1 tvg-id="285151" tvg-name="AR: MIX TV" group-title="EG EGYPT" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0021/0013/brand.gif?itok=7d0dCiXF",AR: MIX TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285151.ts
+#EXTINF:-1 tvg-id="285147" tvg-name="AR: SHA3BEYAT" group-title="EG EGYPT" tvg-logo="https://www.lyngsat.com/logo/tv/ss/sha3beyat-eg.png",AR: SHA3BEYAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285147.ts
+#EXTINF:-1 tvg-id="285145" tvg-name="AR: EGYPTIAN TV" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/egyptiantv.jpg",AR: EGYPTIAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285145.ts
+#EXTINF:-1 tvg-id="285143" tvg-name="AR: AL AHLY" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/AL-AHLY-TV.jpg",AR: AL AHLY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285143.ts
+#EXTINF:-1 tvg-id="285141" tvg-name="AR: ON DRAMA HD" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/ON-DRAMA.jpg",AR: ON DRAMA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285141.ts
+#EXTINF:-1 tvg-id="285140" tvg-name="AR: AL HAYAT TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/dc546fa1bbbf6a0e6a0418aa84cb9dca.jpg",AR: AL HAYAT TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285140.ts
+#EXTINF:-1 tvg-id="285139" tvg-name="AR: ALHAYAT DRAMA" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/5d4c3d55e7f0330f1fca9ca60d96391f.jpg",AR: ALHAYAT DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285139.ts
+#EXTINF:-1 tvg-id="285138" tvg-name="AR: ALHADATH TODAY" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/dcc123e0f22e2981b785affca92e30cd.png",AR: ALHADATH TODAY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285138.ts
+#EXTINF:-1 tvg-id="285136" tvg-name="AR: PANORAMA DRAMA" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/PANORAMA-DRAMA.jpeg",AR: PANORAMA DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285136.ts
+#EXTINF:-1 tvg-id="285133" tvg-name="AR: SADA ELBALAD DRAMA" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/344274c923a3937ccfebbdb0b0f85abe.jpg",AR: SADA ELBALAD DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285133.ts
+#EXTINF:-1 tvg-id="285125" tvg-name="AR: SADA EL BALAD 1" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/054b6b98bb3f022d82d40abeead71056.jpg",AR: SADA EL BALAD 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285125.ts
+#EXTINF:-1 tvg-id="285124" tvg-name="AR: SADA AL BALAD 2" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/cf83d019c6ce1b043e2279a1bc543a7d.JPG",AR: SADA AL BALAD 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285124.ts
+#EXTINF:-1 tvg-id="285122" tvg-name="AR: AL KAHERA WAL NAS" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/dff747ae4e36393683aef53df9c016c5.jpg",AR: AL KAHERA WAL NAS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285122.ts
+#EXTINF:-1 tvg-id="285119" tvg-name="AR: AL NAHAR DRAMA HD" group-title="EG EGYPT" tvg-logo="http://vod-logo.net/photos/d6d3fbc305f65d09023d862217e20af8.jpg",AR: AL NAHAR DRAMA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285119.ts
+#EXTINF:-1 tvg-id="285118" tvg-name="AR: AL NAHAR TV HD" group-title="EG EGYPT" tvg-logo="http://vod-logo.net/photos/e121e5fa155c6146c8c9734b51854832.jpg",AR: AL NAHAR TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285118.ts
+#EXTINF:-1 tvg-id="285116" tvg-name="AR: AL KAHERA WAL NAS 1" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/bd6e646f14cfc12c1b89a403f066b76e.jpg",AR: AL KAHERA WAL NAS 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285116.ts
+#EXTINF:-1 tvg-id="285117" tvg-name="AR: AL KAHERA WAL NAS  2" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/b73c4f754dfef598f2639c340507a2b7.jpg",AR: AL KAHERA WAL NAS  2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285117.ts
+#EXTINF:-1 tvg-id="285112" tvg-name="AR: MANTEQA SHARQIYA" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/alsharqiya.png",AR: MANTEQA SHARQIYA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285112.ts
+#EXTINF:-1 tvg-id="1180" tvg-name="AR: CINEMA PRO" group-title="EG EGYPT" tvg-logo="https://www.lyngsat.com/logo/tv/cc/cinema-pro.png",AR: CINEMA PRO
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1180.ts
+#EXTINF:-1 tvg-id="285109" tvg-name="AR: ELMEHWAR TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/970b951cbf862b5459db10a3421e5aa0.jpg",AR: ELMEHWAR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285109.ts
+#EXTINF:-1 tvg-id="285101" tvg-name="AR: AL AHLY TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/20c979523e25e5e556bc902248423e14.jpg",AR: AL AHLY TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285101.ts
+#EXTINF:-1 tvg-id="285099" tvg-name="AR: MEHWAR TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/6e85b967551fac59adc4401ef5ccd985.jpg",AR: MEHWAR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285099.ts
+#EXTINF:-1 tvg-id="285088" tvg-name="AR: AL THANYA" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/01df5dfc794db3e38ecf0ea5404a4f46.jpg",AR: AL THANYA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285088.ts
+#EXTINF:-1 tvg-id="149677" tvg-name="AR: ON TIME SPORT HD" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/TIME-SPORT.jpg",AR: ON TIME SPORT HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/149677.ts
+#EXTINF:-1 tvg-id="364930" tvg-name="AR: ON TIME SPORT SD" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/TIME-SPORT.jpg",AR: ON TIME SPORT SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/364930.ts
+#EXTINF:-1 tvg-id="281214" tvg-name="AR: ON TIME SPORT 2 HD" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/TIME-SPORT.jpg",AR: ON TIME SPORT 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/281214.ts
+#EXTINF:-1 tvg-id="285087" tvg-name="AR: ON DRAMA TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/cb53ca7ba8bd380b4f6112b6b8bb76e1.jpg",AR: ON DRAMA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285087.ts
+#EXTINF:-1 tvg-id="285084" tvg-name="AR: SCARE TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/0fa67ab947a503f5f3ba41a81909cfe7.jpg",AR: SCARE TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285084.ts
+#EXTINF:-1 tvg-id="285083" tvg-name="AR: MAESTRO TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/b12729e4f30f5440c7eceef31fd204a6.jpg",AR: MAESTRO TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285083.ts
+#EXTINF:-1 tvg-id="285082" tvg-name="AR: ALARABY TV" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/alaraby.jpg",AR: ALARABY TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285082.ts
+#EXTINF:-1 tvg-id="285081" tvg-name="AR: AZHARI TV" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/AZHARI-.jpeg",AR: AZHARI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285081.ts
+#EXTINF:-1 tvg-id="285080" tvg-name="AR: EL SHARQ TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/9957b96620eb85619163f56298bbe85d.jpg",AR: EL SHARQ TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285080.ts
+#EXTINF:-1 tvg-id="285077" tvg-name="AR: WATAN TV" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/abfc2e85a6ff85c8a7e4b7067554451c.jpg",AR: WATAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285077.ts
+#EXTINF:-1 tvg-id="285076" tvg-name="AR: MIX HOLLYWOOD" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/SPAIN/holywood.png",AR: MIX HOLLYWOOD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285076.ts
+#EXTINF:-1 tvg-id="285074" tvg-name="AR: MASPERO ZAMAN" group-title="EG EGYPT" tvg-logo="http://www.vod-logo.net/photos/c82ebda5a80c09e66655ba44a79c2568.jpg",AR: MASPERO ZAMAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285074.ts
+#EXTINF:-1 tvg-id="285072" tvg-name="AR: AL MASRIYA 1" group-title="EG EGYPT" tvg-logo="http://sltv-icon.cms-s.com/logo/MONTENEGRO/al%20masr%c4%b1ya.png",AR: AL MASRIYA 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/285072.ts
+#EXTINF:-1 tvg-id="281213" tvg-name="AR: CBC SOFRA" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/CBC-SOFRA.png",AR: CBC SOFRA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/281213.ts
+#EXTINF:-1 tvg-id="367611" tvg-name="AR: KUWAIT 1 HD" group-title="KW KUWEIT" tvg-logo="http://sltv-icon.cms-s.com/logo/KUWAIT/KTV1.png",AR: KUWAIT 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367611.ts
+#EXTINF:-1 tvg-id="643985" tvg-name="AR: TUNISIE NATIONALE" group-title="TN TUNISIA" tvg-logo="",AR: TUNISIE NATIONALE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643985.ts
+#EXTINF:-1 tvg-id="643984" tvg-name="AR: AL KARMA TV-ME" group-title="AR OTHER ARABIC" tvg-logo="",AR: AL KARMA TV-ME
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643984.ts
+#EXTINF:-1 tvg-id="643983" tvg-name="AR: BAYYINAT TV" group-title="AR OTHER ARABIC" tvg-logo="",AR: BAYYINAT TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643983.ts
+#EXTINF:-1 tvg-id="643982" tvg-name="AR: DUBAI INTERNATIONAL HD" group-title="AR OTHER ARABIC" tvg-logo="",AR: DUBAI INTERNATIONAL HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643982.ts
+#EXTINF:-1 tvg-id="643981" tvg-name="AR: LIBYA ALWATNIEH" group-title="LY LIBYA" tvg-logo="",AR: LIBYA ALWATNIEH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643981.ts
+#EXTINF:-1 tvg-id="643980" tvg-name="AR: KUWAIT TV1 HD" group-title="KW KUWEIT" tvg-logo="",AR: KUWAIT TV1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643980.ts
+#EXTINF:-1 tvg-id="643979" tvg-name="AR: MESAT" group-title="AR OTHER ARABIC" tvg-logo="",AR: MESAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643979.ts
+#EXTINF:-1 tvg-id="643978" tvg-name="AR: AL HADATH NEWS CHANNEL" group-title="AR OTHER ARABIC" tvg-logo="",AR: AL HADATH NEWS CHANNEL
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643978.ts
+#EXTINF:-1 tvg-id="643977" tvg-name="AR: AL QURAN AL KAREEM TV" group-title="AR OTHER ARABIC" tvg-logo="",AR: AL QURAN AL KAREEM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643977.ts
+#EXTINF:-1 tvg-id="643976" tvg-name="AR: AL SUNNAH AL NABAWIYAH" group-title="AR OTHER ARABIC" tvg-logo="",AR: AL SUNNAH AL NABAWIYAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643976.ts
+#EXTINF:-1 tvg-id="643975" tvg-name="AR: AL ZAHRA TV" group-title="AR OTHER ARABIC" tvg-logo="",AR: AL ZAHRA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643975.ts
+#EXTINF:-1 tvg-id="643974" tvg-name="AR: KABE(CANLI) AL QURAN" group-title="AR OTHER ARABIC" tvg-logo="",AR: KABE(CANLI) AL QURAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643974.ts
+#EXTINF:-1 tvg-id="367609" tvg-name="AR: KUWAIT AL ADALAH" group-title="KW KUWEIT" tvg-logo="http://51.158.145.100/picons/logos/AL-ADALAH-TV.jpg",AR: KUWAIT AL ADALAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367609.ts
+#EXTINF:-1 tvg-id="367607" tvg-name="AR: KUWAIT AL DAFRAH" group-title="KW KUWEIT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/kuwait-al-dhafra.png",AR: KUWAIT AL DAFRAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367607.ts
+#EXTINF:-1 tvg-id="367606" tvg-name="AR: KUWAIT AL RAI" group-title="KW KUWEIT" tvg-logo="http://51.158.145.100/picons/logos/alraitv.png",AR: KUWAIT AL RAI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367606.ts
+#EXTINF:-1 tvg-id="367605" tvg-name="AR: KUWAIT TV ARABE HD" group-title="KW KUWEIT" tvg-logo="",AR: KUWAIT TV ARABE HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367605.ts
+#EXTINF:-1 tvg-id="367597" tvg-name="AR: KUWAIT TV ETHRAA HD" group-title="KW KUWEIT" tvg-logo="",AR: KUWAIT TV ETHRAA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367597.ts
+#EXTINF:-1 tvg-id="367595" tvg-name="AR: KUWAIT TV SPORT HD" group-title="KW KUWEIT" tvg-logo="",AR: KUWAIT TV SPORT HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367595.ts
+#EXTINF:-1 tvg-id="367594" tvg-name="AR: KUWAIT SPORT" group-title="KW KUWEIT" tvg-logo="http://sltv-icon.cms-s.com/logo/KUWAIT/KTVSPORT.png",AR: KUWAIT SPORT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/367594.ts
+#EXTINF:-1 tvg-id="beinsportsnews.qa" tvg-name="AR: BEIN SPORT NEWS" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsNews.png",AR: BEIN SPORT NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30067.ts
+#EXTINF:-1 tvg-id="142422" tvg-name="AR: BEIN SPORTS GLOBAL" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSports.png",AR: BEIN SPORTS GLOBAL
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/142422.ts
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: BEIN SPORTS 1 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/turkeyT/bein_sports_1.png",AR: BEIN SPORTS 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/534.ts
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: BEIN SPORTS 2 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beinSports2.png",AR: BEIN SPORTS 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/535.ts
+#EXTINF:-1 tvg-id="beinsports3.qa" tvg-name="AR: BEIN SPORTS 3 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beinSports3.png",AR: BEIN SPORTS 3 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/536.ts
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: BEIN SPORTS 4 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beinSports4.png",AR: BEIN SPORTS 4 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/537.ts
+#EXTINF:-1 tvg-id="beinsports5.qa" tvg-name="AR: BEIN SPORTS 5 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beinSports5.png",AR: BEIN SPORTS 5 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/538.ts
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: BEIN SPORTS 6 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSports6.png",AR: BEIN SPORTS 6 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/747.ts
+#EXTINF:-1 tvg-id="beinsports7.qa" tvg-name="AR: BEIN SPORTS 7 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSports7.png",AR: BEIN SPORTS 7 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/748.ts
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: BEIN SPORTS 8 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsPremium1.png",AR: BEIN SPORTS 8 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/749.ts
+#EXTINF:-1 tvg-id="beinsports9.qa" tvg-name="AR: BEIN SPORTS 9 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsPremium2.png",AR: BEIN SPORTS 9 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/750.ts
+#EXTINF:-1 tvg-id="beinsports10olympic.qa" tvg-name="AR: BEIN XTRA HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsPremium3.png",AR: BEIN XTRA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/751.ts
+#EXTINF:-1 tvg-id="beinsports11.qa" tvg-name="AR: BEIN ENGLISH 1 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish.png",AR: BEIN ENGLISH 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/752.ts
+#EXTINF:-1 tvg-id="beinsports12.qa" tvg-name="AR: BEIN ENGLISH 2 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish2.png",AR: BEIN ENGLISH 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/209345.ts
+#EXTINF:-1 tvg-id="3693" tvg-name="AR: NILE SPORT" group-title="EG EGYPT" tvg-logo="http://51.158.145.100/picons/logos/NILE-SPORT.jpg",AR: NILE SPORT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/3693.ts
+#EXTINF:-1 tvg-id="alkassone.qa" tvg-name="AR: ALKASS 1 HD" group-title="AR SPORT" tvg-logo="https://banner2.kisspng.com/20180624/yxj/kisspng-al-kass-sports-channels-qatar-television-channel-n-5b30624c25d583.398361921529897548155.jpg",AR: ALKASS 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14526.ts
+#EXTINF:-1 tvg-id="alkasstwo.qa" tvg-name="AR: ALKASS 2 HD" group-title="AR SPORT" tvg-logo="https://banner2.kisspng.com/20180624/yxj/kisspng-al-kass-sports-channels-qatar-television-channel-n-5b30624c25d583.398361921529897548155.jpg",AR: ALKASS 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14527.ts
+#EXTINF:-1 tvg-id="476672" tvg-name="AR: AL KASS 3 HD" group-title="AR SPORT" tvg-logo="https://banner2.kisspng.com/20180624/yxj/kisspng-al-kass-sports-channels-qatar-television-channel-n-5b30624c25d583.398361921529897548155.jpg",AR: AL KASS 3 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/476672.ts
+#EXTINF:-1 tvg-id="alkassthree.qa" tvg-name="AR: AL KASS 4 HD" group-title="AR SPORT" tvg-logo="https://banner2.kisspng.com/20180624/yxj/kisspng-al-kass-sports-channels-qatar-television-channel-n-5b30624c25d583.398361921529897548155.jpg",AR: AL KASS 4 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/14529.ts
+#EXTINF:-1 tvg-id="578372" tvg-name="AR: ALKASS 5 HD" group-title="AR SPORT" tvg-logo="https://banner2.kisspng.com/20180624/yxj/kisspng-al-kass-sports-channels-qatar-television-channel-n-5b30624c25d583.398361921529897548155.jpg",AR: ALKASS 5 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/578372.ts
+#EXTINF:-1 tvg-id="abudhabisports1.ae" tvg-name="AR: ABU DHABI SPORT 1 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ABUDABISPORT/ABUDHABISPORTS1.png",AR: ABU DHABI SPORT 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30056.ts
+#EXTINF:-1 tvg-id="abudhabisports2.ae" tvg-name="AR: ABU DHABI SPORT 2 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ABUDABISPORT/ABUDHABISPORTS2.png",AR: ABU DHABI SPORT 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13228.ts
+#EXTINF:-1 tvg-id="abudhabisports3.ae" tvg-name="AR: ABU DHABI SPORT 3 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ABUDABISPORT/ABUDHABISPORTS3.png",AR: ABU DHABI SPORT 3 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/13226.ts
+#EXTINF:-1 tvg-id="abudhabisports4.ae" tvg-name="AR: ABU DHABI SPORT 4 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ABUDABISPORT/ABUDHABISPORTS4.png",AR: ABU DHABI SPORT 4 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/177708.ts
+#EXTINF:-1 tvg-id="653459" tvg-name="AR: H2 HD (MULTISUB)" group-title="AR OTHER ARABIC" tvg-logo="",AR: H2 HD (MULTISUB)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/653459.ts
+#EXTINF:-1 tvg-id="saudisport1.sa" tvg-name="AR: KSA SPORTS 1" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/ksaSports1.png",AR: KSA SPORTS 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162581.ts
+#EXTINF:-1 tvg-id="saudisport2.sa" tvg-name="AR: KSA SPORTS 2" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/ksaSports2.png",AR: KSA SPORTS 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/162572.ts
+#EXTINF:-1 tvg-id="169814" tvg-name="AR: KSA SPORTS 3" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/ksaSports3.png",AR: KSA SPORTS 3
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/169814.ts
+#EXTINF:-1 tvg-id="169813" tvg-name="AR: KSA SPORTS 4" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/ksaSports4.png",AR: KSA SPORTS 4
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/169813.ts
+#EXTINF:-1 tvg-id="706139" tvg-name="AR: VIP BEIN SPORTS MAX 1" group-title="AR SPORT" tvg-logo="https://www.pngfind.com/pngs/m/99-993160_logo-bein-sports-max-bein-sports-max-logo.png",AR: VIP BEIN SPORTS MAX 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/706139.ts
+#EXTINF:-1 tvg-id="706140" tvg-name="AR: VIP BEIN SPORTS MAX 2" group-title="AR SPORT" tvg-logo="https://www.pngfind.com/pngs/m/99-993160_logo-bein-sports-max-bein-sports-max-logo.png",AR: VIP BEIN SPORTS MAX 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/706140.ts
+#EXTINF:-1 tvg-id="643765" tvg-name="AR: VIP ALWAN SPORT 1 HD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643765.ts
+#EXTINF:-1 tvg-id="643764" tvg-name="AR: VIP ALWAN SPORT 1 SD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 1 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643764.ts
+#EXTINF:-1 tvg-id="643763" tvg-name="AR: VIP ALWAN SPORT 2 HD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643763.ts
+#EXTINF:-1 tvg-id="643762" tvg-name="AR: VIP ALWAN SPORT 2 SD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 2 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643762.ts
+#EXTINF:-1 tvg-id="643761" tvg-name="AR: VIP ALWAN SPORT 3 HD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 3 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643761.ts
+#EXTINF:-1 tvg-id="643760" tvg-name="AR: VIP ALWAN SPORT 3 SD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 3 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643760.ts
+#EXTINF:-1 tvg-id="643759" tvg-name="AR: VIP ALWAN SPORT 4 HD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 4 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643759.ts
+#EXTINF:-1 tvg-id="643758" tvg-name="AR: VIP ALWAN SPORT 4 SD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 4 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643758.ts
+#EXTINF:-1 tvg-id="643757" tvg-name="AR: VIP ALWAN SPORT 5 HD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 5 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643757.ts
+#EXTINF:-1 tvg-id="643756" tvg-name="AR: VIP ALWAN SPORT 5 SD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 5 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643756.ts
+#EXTINF:-1 tvg-id="643755" tvg-name="AR: VIP ALWAN SPORT 6 HD" group-title="AR SPORT" tvg-logo="https://static.nicegram.app/features/telegram_channel_icons/8fbd1510-9e0d-48b9-aba6-884fb8c8a5a5.jpeg",AR: VIP ALWAN SPORT 6 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/643755.ts
+#EXTINF:-1 tvg-id="623773" tvg-name="AR: THMANYAH 1 HD" group-title="AR SPORT" tvg-logo="https://cdn.brandfetch.io/iddjTeLzI4/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",AR: THMANYAH 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/623773.ts
+#EXTINF:-1 tvg-id="623774" tvg-name="AR: THMANYAH 2 HD" group-title="AR SPORT" tvg-logo="https://cdn.brandfetch.io/iddjTeLzI4/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",AR: THMANYAH 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/623774.ts
+#EXTINF:-1 tvg-id="623775" tvg-name="AR: THMANYAH 3 HD" group-title="AR SPORT" tvg-logo="https://cdn.brandfetch.io/iddjTeLzI4/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",AR: THMANYAH 3 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/623775.ts
+#EXTINF:-1 tvg-id="623772" tvg-name="AR: THMANYAH 3 FHD" group-title="AR SPORT" tvg-logo="https://cdn.brandfetch.io/iddjTeLzI4/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",AR: THMANYAH 3 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/623772.ts
+#EXTINF:-1 tvg-id="623771" tvg-name="AR: THMANYAH 2 FHD" group-title="AR SPORT" tvg-logo="https://cdn.brandfetch.io/iddjTeLzI4/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",AR: THMANYAH 2 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/623771.ts
+#EXTINF:-1 tvg-id="623770" tvg-name="AR: THMANYAH 1 FHD" group-title="AR SPORT" tvg-logo="https://cdn.brandfetch.io/iddjTeLzI4/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B",AR: THMANYAH 1 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/623770.ts
+#EXTINF:-1 tvg-id="507974" tvg-name="AR: VIP BEIN AFC FHD" group-title="AR SPORT" tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1648113954.png",AR: VIP BEIN AFC FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/507974.ts
+#EXTINF:-1 tvg-id="508306" tvg-name="AR: VIP BEIN AFC 1 FHD" group-title="AR SPORT" tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1648113954.png",AR: VIP BEIN AFC 1 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/508306.ts
+#EXTINF:-1 tvg-id="508307" tvg-name="AR: VIP BEIN AFC 2 FHD" group-title="AR SPORT" tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1648113954.png",AR: VIP BEIN AFC 2 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/508307.ts
+#EXTINF:-1 tvg-id="508308" tvg-name="AR: VIP BEIN AFC 3 FHD" group-title="AR SPORT" tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/1648113954.png",AR: VIP BEIN AFC 3 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/508308.ts
+#EXTINF:-1 tvg-id="333091" tvg-name="AR: VIP BEIN SPORT XTRA 1 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beINSportsXtra1.png",AR: VIP BEIN SPORT XTRA 1 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/333091.ts
+#EXTINF:-1 tvg-id="333090" tvg-name="AR: VIP BEIN SPORT XTRA 2 HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beINSportsXtra2.png",AR: VIP BEIN SPORT XTRA 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/333090.ts
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: VIP BEIN SPORT 1 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/turkeyT/bein_sports_1.png",AR: VIP BEIN SPORT 1 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133816.ts
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: VIP BEIN SPORT 2 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/turkeyT/bein_sports_2.png",AR: VIP BEIN SPORT 2 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133817.ts
+#EXTINF:-1 tvg-id="beinsports3.qa" tvg-name="AR: VIP BEIN SPORT 3 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/turkeyT/bein_sports_3.png",AR: VIP BEIN SPORT 3 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133818.ts
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: VIP BEIN SPORT 4 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINSPORT41.2MB.png",AR: VIP BEIN SPORT 4 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133819.ts
+#EXTINF:-1 tvg-id="beinsports5.qa" tvg-name="AR: VIP BEIN SPORT 5 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINSPORT51.2MB.png",AR: VIP BEIN SPORT 5 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133820.ts
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: VIP BEIN SPORT 6 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSports6.png",AR: VIP BEIN SPORT 6 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133821.ts
+#EXTINF:-1 tvg-id="beinsports7.qa" tvg-name="AR: VIP BEIN SPORT 7 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSports7.png",AR: VIP BEIN SPORT 7 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133822.ts
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: VIP BEIN XTRA FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsPremium1.png",AR: VIP BEIN XTRA FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133823.ts
+#EXTINF:-1 tvg-id="beinsports9.qa" tvg-name="AR: VIP BEIN SPORT 9 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beinSportsPremium2.png",AR: VIP BEIN SPORT 9 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/139572.ts
+#EXTINF:-1 tvg-id="beinsports10olympic.qa" tvg-name="AR: VIP BEIN SPORT 8 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsPremium3.png",AR: VIP BEIN SPORT 8 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/139573.ts
+#EXTINF:-1 tvg-id="beinsports11.qa" tvg-name="AR: VIP BEIN ENGLISH 1 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish.png",AR: VIP BEIN ENGLISH 1 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/139574.ts
+#EXTINF:-1 tvg-id="beinsports12.qa" tvg-name="AR: VIP BEIN ENGLISH 2 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish2.png",AR: VIP BEIN ENGLISH 2 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/139575.ts
+#EXTINF:-1 tvg-id="beinsports13.qa" tvg-name="AR: VIP BEIN ENGLISH 3 FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish3.png",AR: VIP BEIN ENGLISH 3 FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133824.ts
+#EXTINF:-1 tvg-id="193355" tvg-name="AR: BEIN SPORT NBA HD 1080P" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beinSportsNba.png",AR: BEIN SPORT NBA HD 1080P
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/193355.ts
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: VIP BEIN SPORT 1 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/turkeyT/bein_sports_1.png",AR: VIP BEIN SPORT 1 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/209441.ts
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: VIP BEIN SPORT 2 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINSPORT21.2MB.png",AR: VIP BEIN SPORT 2 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/211432.ts
+#EXTINF:-1 tvg-id="beinsports3.qa" tvg-name="AR: VIP BEIN SPORT 3 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINSPORT31.2MB.png",AR: VIP BEIN SPORT 3 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/211433.ts
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: VIP BEIN SPORT 4 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINSPORT41.2MB.png",AR: VIP BEIN SPORT 4 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/211434.ts
+#EXTINF:-1 tvg-id="beinsports5.qa" tvg-name="AR: VIP BEIN SPORT 5 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINSPORT51.2MB.png",AR: VIP BEIN SPORT 5 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/211435.ts
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: VIP BEIN SPORT 6 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSports6.png",AR: VIP BEIN SPORT 6 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/211436.ts
+#EXTINF:-1 tvg-id="beinsports7.qa" tvg-name="AR: VIP BEIN SPORT 7 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSports7.png",AR: VIP BEIN SPORT 7 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/211437.ts
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: VIP BEIN SPORT 8 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsPremium1.png",AR: VIP BEIN SPORT 8 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/211438.ts
+#EXTINF:-1 tvg-id="beinsports11.qa" tvg-name="AR: VIP BEIN ENGLISH 1 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish.png",AR: VIP BEIN ENGLISH 1 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295924.ts
+#EXTINF:-1 tvg-id="beinsports12.qa" tvg-name="AR: VIP BEIN ENGLISH 2 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish2.png",AR: VIP BEIN ENGLISH 2 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295925.ts
+#EXTINF:-1 tvg-id="beinsports13.qa" tvg-name="AR: VIP BEIN ENGLISH 3 HD HEVC" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish3.png",AR: VIP BEIN ENGLISH 3 HD HEVC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/295926.ts
+#EXTINF:-1 tvg-id="beinsports1.qa" tvg-name="AR: VIP BEIN SPORT 01 SD" group-title="AR SPORT" tvg-logo="https://tvlogo.xyz/Bein/HD1.png",AR: VIP BEIN SPORT 01 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294134.ts
+#EXTINF:-1 tvg-id="beinsports2.qa" tvg-name="AR: VIP BEIN SPORT 02 SD" group-title="AR SPORT" tvg-logo="https://tvlogo.xyz/Bein/HD2.png",AR: VIP BEIN SPORT 02 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294133.ts
+#EXTINF:-1 tvg-id="456182" tvg-name="AR: VIP BEIN SPORT 03 SD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/beinSports3.png",AR: VIP BEIN SPORT 03 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/456182.ts
+#EXTINF:-1 tvg-id="beinsports4.qa" tvg-name="AR: VIP BEIN SPORT 04 SD" group-title="AR SPORT" tvg-logo="https://tvlogo.xyz/Bein/HD4.png",AR: VIP BEIN SPORT 04 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294131.ts
+#EXTINF:-1 tvg-id="beinsports5.qa" tvg-name="AR: VIP BEIN SPORT 05 SD" group-title="AR SPORT" tvg-logo="https://tvlogo.xyz/Bein/HD5.png",AR: VIP BEIN SPORT 05 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294130.ts
+#EXTINF:-1 tvg-id="beinsports6.qa" tvg-name="AR: VIP BEIN SPORT 06 SD" group-title="AR SPORT" tvg-logo="https://tvlogo.xyz/Bein/HD6.png",AR: VIP BEIN SPORT 06 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294129.ts
+#EXTINF:-1 tvg-id="beinsports7.qa" tvg-name="AR: VIP BEIN SPORT 07 SD" group-title="AR SPORT" tvg-logo="https://tvlogo.xyz/Bein/HD7.png",AR: VIP BEIN SPORT 07 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294128.ts
+#EXTINF:-1 tvg-id="beinsports8.qa" tvg-name="AR: VIP BEIN SPORT 08 SD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinsport.png",AR: VIP BEIN SPORT 08 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294127.ts
+#EXTINF:-1 tvg-id="beinsports9.qa" tvg-name="AR: VIP BEIN SPORT 09 SD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinsport.png",AR: VIP BEIN SPORT 09 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294126.ts
+#EXTINF:-1 tvg-id="beinsports11.qa" tvg-name="AR: VIP BEIN ENGLISH 1 SD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish.png",AR: VIP BEIN ENGLISH 1 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/294124.ts
+#EXTINF:-1 tvg-id="333089" tvg-name="AR: VIP BEIN ENGLISH 2 SD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/beinSportsEnglish2.png",AR: VIP BEIN ENGLISH 2 SD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/333089.ts
+#EXTINF:-1 tvg-id="430401" tvg-name="AR: VIP AD|ABU DHABI 1 PREMIUM HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/AbuDhabiSportsPremium1.png",AR: VIP AD|ABU DHABI 1 PREMIUM HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/430401.ts
+#EXTINF:-1 tvg-id="430400" tvg-name="AR: VIP AD|ABU DHABI 1 PREMIUM FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/AbuDhabiSportsPremium1.png",AR: VIP AD|ABU DHABI 1 PREMIUM FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/430400.ts
+#EXTINF:-1 tvg-id="430399" tvg-name="AR: VIP AD|ABU DHABI 2 PREMIUM HD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/AbuDhabiSportsPremium2.png",AR: VIP AD|ABU DHABI 2 PREMIUM HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/430399.ts
+#EXTINF:-1 tvg-id="430398" tvg-name="AR: VIP AD|ABU DHABI 2 PREMIUM FHD" group-title="AR SPORT" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/AbuDhabiSportsPremium2.png",AR: VIP AD|ABU DHABI 2 PREMIUM FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/430398.ts
+#EXTINF:-1 tvg-id="305836" tvg-name="AR: VIP BEIN MOVIES 1 HEVC (PREMIERE)" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/beinmoviespremiere.png",AR: VIP BEIN MOVIES 1 HEVC (PREMIERE)
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/305836.ts
+#EXTINF:-1 tvg-id="305837" tvg-name="AR: VIP BEIN MOVIES 2 HEVC (ACTION) " group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/beinmoviesactionhd.png",AR: VIP BEIN MOVIES 2 HEVC (ACTION) 
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/305837.ts
+#EXTINF:-1 tvg-id="beinmovies1.qa" tvg-name="AR: VIP BEIN MOVIES 1 HD PREMIERE" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/beinmoviespremierehd.png",AR: VIP BEIN MOVIES 1 HD PREMIERE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133825.ts
+#EXTINF:-1 tvg-id="beinmovies2.qa" tvg-name="AR: VIP BEIN MOVIES 2 HD ACTION" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/beinmoviesaction2hd.png",AR: VIP BEIN MOVIES 2 HD ACTION
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133826.ts
+#EXTINF:-1 tvg-id="beinmovies3.qa" tvg-name="AR: VIP BEIN MOVIES 3 HD DRAMA" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/beinmoviescomedyhd.png",AR: VIP BEIN MOVIES 3 HD DRAMA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/133828.ts
+#EXTINF:-1 tvg-id="beinmovies4.qa" tvg-name="AR: VIP BEIN MOVIES 4 HD FAMILY" group-title="AR MOVIES" tvg-logo="http://51.158.145.100/picons/logos/beinmoviesfamilyhd.png",AR: VIP BEIN MOVIES 4 HD FAMILY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30289.ts
+#EXTINF:-1 tvg-id="308016" tvg-name="AR: VIP BEIN DRAMA FHD" group-title="AR MOVIES" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINDRAMA.png",AR: VIP BEIN DRAMA FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/308016.ts
+#EXTINF:-1 tvg-id="308015" tvg-name="AR: VIP BEIN BARAEM FHD" group-title="AR KIDS" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINBARAEM.png",AR: VIP BEIN BARAEM FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/308015.ts
+#EXTINF:-1 tvg-id="308014" tvg-name="AR: VIP BEIN BE JUNIOR FHD" group-title="AR KIDS" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINBEJUNIOR.png",AR: VIP BEIN BE JUNIOR FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/308014.ts
+#EXTINF:-1 tvg-id="308012" tvg-name="AR: VIP BEIN JEEM FHD" group-title="AR KIDS" tvg-logo="http://sltv-icon.cms-s.com/logo/BEIN/BEINJEEMHD.png",AR: VIP BEIN JEEM FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/308012.ts
+#EXTINF:-1 tvg-id="286875" tvg-name="AR: BEIN DRAMA HD" group-title="AR MOVIES" tvg-logo="https://upload.wikimedia.org/wikipedia/ar/thumb/a/a1/Beindrama.jpg/220px-Beindrama.jpg",AR: BEIN DRAMA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/286875.ts
+#EXTINF:-1 tvg-id="alyawm.sa" tvg-name="AR: OSN AL YAWM HD" group-title="AR OSN PREMIUM" tvg-logo="http://content.osn.com/bob/745x419/YAW.jpg",AR: OSN AL YAWM HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132305.ts
+#EXTINF:-1 tvg-id="132313" tvg-name="AR: OSN MUSALSALAT" group-title="AR OSN PREMIUM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1k4xmlWstjW7GBhsycvoP3BBhH3CtURHz2CVSxey0MsngHFPq",AR: OSN MUSALSALAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132313.ts
+#EXTINF:-1 tvg-id="cinema1.sa" tvg-name="AR: OSN CINEMA 1" group-title="AR OSN PREMIUM" tvg-logo="http://51.158.145.100/picons/logos/cinema1.jpg",AR: OSN CINEMA 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30297.ts
+#EXTINF:-1 tvg-id="osnyahala.ae" tvg-name="AR: OSN YA HALA HD" group-title="AR OSN PREMIUM" tvg-logo="http://content.osn.com/logo/channel/cropped/OYC.png",AR: OSN YA HALA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132286.ts
+#EXTINF:-1 tvg-id="osnyahalacinima.ae" tvg-name="AR: OSN YA HALA AFLAM HD" group-title="AR OSN PREMIUM" tvg-logo="https://s3-eu-west-1.amazonaws.com/photo.elcinema.com/tvguide/1285_1.png",AR: OSN YA HALA AFLAM HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132315.ts
+#EXTINF:-1 tvg-id="osnmovies.ae" tvg-name="AR: OSN MOVIES HOLLYWOOD HD" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/SPAIN/holywood.png",AR: OSN MOVIES HOLLYWOOD HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/180632.ts
+#EXTINF:-1 tvg-id="osnsaction.ae" tvg-name="AR: OSN MOVIES ACTION HD" group-title="AR OSN PREMIUM" tvg-logo="https://s3-eu-west-1.amazonaws.com/photo.elcinema.com/tvguide/1211_1.png",AR: OSN MOVIES ACTION HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/180633.ts
+#EXTINF:-1 tvg-id="osncomedy.ae" tvg-name="AR: OSN MOVIES COMEDY HD" group-title="AR OSN PREMIUM" tvg-logo="https://s3-eu-west-1.amazonaws.com/photo.elcinema.com/tvguide/1257_1.png",AR: OSN MOVIES COMEDY HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/180634.ts
+#EXTINF:-1 tvg-id="osnmoviesfirsthd.ae" tvg-name="AR: OSN MOVIES PREMIERE HD" group-title="AR OSN PREMIUM" tvg-logo="https://media.elcinema.com/tvguide/1213_1.png",AR: OSN MOVIES PREMIERE HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132306.ts
+#EXTINF:-1 tvg-id="starmovies.sa" tvg-name="AR: OSN STAR MOVIE" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osnStarMovies.png",AR: OSN STAR MOVIE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132297.ts
+#EXTINF:-1 tvg-id="osnseriesfirst.ae" tvg-name="AR: OSN SERIES FIRST" group-title="AR OSN PREMIUM" tvg-logo="https://s3-eu-west-1.amazonaws.com/photo.elcinema.com/tvguide/1256_1.png",AR: OSN SERIES FIRST
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/194548.ts
+#EXTINF:-1 tvg-id="bbcearthenglish.qa" tvg-name="AR: OSN SKY NEWS" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ZaDstv/sky%20News.png",AR: OSN SKY NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132367.ts
+#EXTINF:-1 tvg-id="567424" tvg-name="AR: OSN TV YA HALA" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN TV YA HALA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567424.ts
+#EXTINF:-1 tvg-id="567423" tvg-name="AR: OSN YA HALA  AFLAM" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN YA HALA  AFLAM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567423.ts
+#EXTINF:-1 tvg-id="567422" tvg-name="AR: OSN YA HALA BIL ARABI" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN YA HALA BIL ARABI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567422.ts
+#EXTINF:-1 tvg-id="567421" tvg-name="AR: OSN AL YAWM" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN AL YAWM
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567421.ts
+#EXTINF:-1 tvg-id="567420" tvg-name="AR: OSN ALFA MUSALSALAT 1" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN ALFA MUSALSALAT 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567420.ts
+#EXTINF:-1 tvg-id="567419" tvg-name="AR: OSN ALFA MUSALSALAT 2" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN ALFA MUSALSALAT 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567419.ts
+#EXTINF:-1 tvg-id="567418" tvg-name="AR: OSN MOVIES ACTION" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN MOVIES ACTION
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567418.ts
+#EXTINF:-1 tvg-id="567417" tvg-name="AR: OSN MOVIES PREMIERE" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN MOVIES PREMIERE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567417.ts
+#EXTINF:-1 tvg-id="567415" tvg-name="AR: OSN SHOWCASE" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN SHOWCASE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567415.ts
+#EXTINF:-1 tvg-id="567413" tvg-name="AR: OSN MOVIES HOLLYWOOD" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN MOVIES HOLLYWOOD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567413.ts
+#EXTINF:-1 tvg-id="567411" tvg-name="AR: OSN MOVIES CRIME" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN MOVIES CRIME
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567411.ts
+#EXTINF:-1 tvg-id="567409" tvg-name="AR: OSN TV NOW" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN TV NOW
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567409.ts
+#EXTINF:-1 tvg-id="567407" tvg-name="AR: OSN STAR ACTION" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN STAR ACTION
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567407.ts
+#EXTINF:-1 tvg-id="567406" tvg-name="AR: OSN STAR WORLD" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN STAR WORLD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567406.ts
+#EXTINF:-1 tvg-id="567405" tvg-name="AR: OSN E!" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN E!
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567405.ts
+#EXTINF:-1 tvg-id="567395" tvg-name="AR: OSN MOVIES FAMILY" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN MOVIES FAMILY
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567395.ts
+#EXTINF:-1 tvg-id="567394" tvg-name="AR: OSN DISNEY CHANNEL" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN DISNEY CHANNEL
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567394.ts
+#EXTINF:-1 tvg-id="567392" tvg-name="AR: OSN TV KIDS" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN TV KIDS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567392.ts
+#EXTINF:-1 tvg-id="567391" tvg-name="AR: OSN KIDS ZONE" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN KIDS ZONE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567391.ts
+#EXTINF:-1 tvg-id="567389" tvg-name="AR: OSN NICKTOONS" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN NICKTOONS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567389.ts
+#EXTINF:-1 tvg-id="567387" tvg-name="AR: OSN CINEMA 2" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN CINEMA 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567387.ts
+#EXTINF:-1 tvg-id="567386" tvg-name="AR: OSN AL SAFWA" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN AL SAFWA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567386.ts
+#EXTINF:-1 tvg-id="567384" tvg-name="AR: OSN AL FANN" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN AL FANN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567384.ts
+#EXTINF:-1 tvg-id="567380" tvg-name="AR: OSN ART HEKAYAT 1" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN ART HEKAYAT 1
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567380.ts
+#EXTINF:-1 tvg-id="567379" tvg-name="AR: OSN ART HEKAYAT 2" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN ART HEKAYAT 2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/567379.ts
+#EXTINF:-1 tvg-id="tlc.sa" tvg-name="AR: OSN TLC" group-title="AR OSN PREMIUM" tvg-logo="https://cablevision.com.lb/Content/uploads/Channel/7533_tlc.jpg",AR: OSN TLC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132293.ts
+#EXTINF:-1 tvg-id="history.sa" tvg-name="AR: OSN HISTORY HD" group-title="AR OSN PREMIUM" tvg-logo="https://img1.pnghut.com/t/12/2/1/tSwfWmXpTD/six-brand-television-history-hd-channel.jpg",AR: OSN HISTORY HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132300.ts
+#EXTINF:-1 tvg-id="208570" tvg-name="AR: OSN W" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/ARABE/osn.png",AR: OSN W
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/208570.ts
+#EXTINF:-1 tvg-id="132353" tvg-name="AR: OSN FATAFEAT" group-title="AR OSN PREMIUM" tvg-logo="http://sltv-icon.cms-s.com/logo/SAUDIARABIA/osnFatafeat.png",AR: OSN FATAFEAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132353.ts
+#EXTINF:-1 tvg-id="discovery.sa" tvg-name="AR: OSN DISCOVERY HD" group-title="AR OSN PREMIUM" tvg-logo="https://p7.hiclipart.com/preview/512/390/419/discovery-channel-television-channel-discovery-hd-television-show-science.jpg",AR: OSN DISCOVERY HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/132358.ts
+#EXTINF:-1 tvg-id="291640" tvg-name="AR: OSN NICKELODEON" group-title="AR OSN PREMIUM" tvg-logo="https://images.fanpop.com/images/image_uploads/OSN-logo-old-school-nickelodeon-39575_353_204.jpg",AR: OSN NICKELODEON
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/291640.ts
+#EXTINF:-1 tvg-id="288440" tvg-name="AR: OSN MEZZE" group-title="AR OSN PREMIUM" tvg-logo="https://cne-eg.com/uploads/logos/20201810134328.png",AR: OSN MEZZE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/288440.ts
+#EXTINF:-1 tvg-id="osnkidzonetv.ae" tvg-name="AR: OSN KID ZONE" group-title="AR OSN PREMIUM" tvg-logo="http://content.osn.com/logo/channel/cropped/KDZ.png",AR: OSN KID ZONE
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/180631.ts
+#EXTINF:-1 tvg-id="135950" tvg-name="KU: ----- KURDISH -----" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/flag/kurdish.png",KU: ----- KURDISH -----
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/135950.ts
+#EXTINF:-1 tvg-id="94642" tvg-name="KURD: MEDYA HABER HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/MEDYAHABERTV.png",KURD: MEDYA HABER HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/94642.ts
+#EXTINF:-1 tvg-id="339810" tvg-name="KURD: MEDYA HABER FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/MEDYAHABERTV.png",KURD: MEDYA HABER FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/339810.ts
+#EXTINF:-1 tvg-id="312109" tvg-name="KURD: WAAR HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/WAAR_TV_HD.png",KURD: WAAR HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/312109.ts
+#EXTINF:-1 tvg-id="511305" tvg-name="KURD: WAAR FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/WAAR_TV_HD.png",KURD: WAAR FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511305.ts
+#EXTINF:-1 tvg-id="511306" tvg-name="KURD: STERK TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/STERKTV.png",KURD: STERK TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511306.ts
+#EXTINF:-1 tvg-id="588" tvg-name="KURD: STERK TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/STERKTV.png",KURD: STERK TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/588.ts
+#EXTINF:-1 tvg-id="165271" tvg-name="KURD: JIN TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/jinTv.png",KURD: JIN TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/165271.ts
+#EXTINF:-1 tvg-id="528767" tvg-name="KURD: JIN TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/jinTv.png",KURD: JIN TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528767.ts
+#EXTINF:-1 tvg-id="579" tvg-name="KURD: KURDMAX TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxKurmanji.png",KURD: KURDMAX TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/579.ts
+#EXTINF:-1 tvg-id="528771" tvg-name="KURD: KURDMAX TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxKurmanji.png",KURD: KURDMAX TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528771.ts
+#EXTINF:-1 tvg-id="586" tvg-name="KURD: RONAHI TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/RONAHITV.png",KURD: RONAHI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/586.ts
+#EXTINF:-1 tvg-id="528769" tvg-name="KURD: RONAHI TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/RONAHITV.png",KURD: RONAHI TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528769.ts
+#EXTINF:-1 tvg-id="511332" tvg-name="KURD: CIRA TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/CIRATV.png",KURD: CIRA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511332.ts
+#EXTINF:-1 tvg-id="7604" tvg-name="KURD: CIRA TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/CIRATV.png",KURD: CIRA TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/7604.ts
+#EXTINF:-1 tvg-id="1126" tvg-name="KURD: RUDAW TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/RUDAWHD.png",KURD: RUDAW TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/1126.ts
+#EXTINF:-1 tvg-id="528770" tvg-name="KURD: RUDAW TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/RUDAWHD.png",KURD: RUDAW TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528770.ts
+#EXTINF:-1 tvg-id="511315" tvg-name="KURD: MED MUSIC TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/MEDMUZIK.png",KURD: MED MUSIC TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511315.ts
+#EXTINF:-1 tvg-id="528768" tvg-name="KURD: ATV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/atvKurdi.png",KURD: ATV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528768.ts
+#EXTINF:-1 tvg-id="8174" tvg-name="KURD: NRT HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/NRTHD.png",KURD: NRT HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8174.ts
+#EXTINF:-1 tvg-id="511312" tvg-name="KURD: NRT FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/NRTHD.png",KURD: NRT FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511312.ts
+#EXTINF:-1 tvg-id="8175" tvg-name="KURD: NRT 2 HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/NRT2HD.png",KURD: NRT 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8175.ts
+#EXTINF:-1 tvg-id="140021" tvg-name="KURD: NET TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/NETHD.png",KURD: NET TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/140021.ts
+#EXTINF:-1 tvg-id="528775" tvg-name="KURD: NET TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/NETHD.png",KURD: NET TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528775.ts
+#EXTINF:-1 tvg-id="2942" tvg-name="KURD: TRT KURDI HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/TRTKURDIHDPLUS.png",KURD: TRT KURDI HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/2942.ts
+#EXTINF:-1 tvg-id="528774" tvg-name="KURD: TRT KURDI FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/TRTKURDIHDPLUS.png",KURD: TRT KURDI FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528774.ts
+#EXTINF:-1 tvg-id="49881" tvg-name="KURD: SPEDA TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/SPEDATV.png",KURD: SPEDA TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/49881.ts
+#EXTINF:-1 tvg-id="511307" tvg-name="KURD: SPEDA TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/SPEDATV.png",KURD: SPEDA TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511307.ts
+#EXTINF:-1 tvg-id="578" tvg-name="KURD: KURDISTAN TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/KURDISTANTVHD.png",KURD: KURDISTAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/578.ts
+#EXTINF:-1 tvg-id="511319" tvg-name="KURD: KURDISTAN TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/KURDISTANTVHD.png",KURD: KURDISTAN TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511319.ts
+#EXTINF:-1 tvg-id="8178" tvg-name="KURD: KURDSAT TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/KURDSATHD.png",KURD: KURDSAT TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8178.ts
+#EXTINF:-1 tvg-id="511318" tvg-name="KURD: KURDSAT TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/KURDSATHD.png",KURD: KURDSAT TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511318.ts
+#EXTINF:-1 tvg-id="581" tvg-name="KURD: ZAGROS TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ZAGROSTV.png",KURD: ZAGROS TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/581.ts
+#EXTINF:-1 tvg-id="528773" tvg-name="KURD: ZAGROS TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ZAGROSTV.png",KURD: ZAGROS TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528773.ts
+#EXTINF:-1 tvg-id="528776" tvg-name="KURD: ARYEN TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ARYENTV.png",KURD: ARYEN TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528776.ts
+#EXTINF:-1 tvg-id="8184" tvg-name="KURD: ARYEN TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ARYENTV.png",KURD: ARYEN TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8184.ts
+#EXTINF:-1 tvg-id="259179" tvg-name="KURD: PAYAM TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/payamTv.png",KURD: PAYAM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/259179.ts
+#EXTINF:-1 tvg-id="30354" tvg-name="KURD: ZAROK TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ZAROKTV.png",KURD: ZAROK TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30354.ts
+#EXTINF:-1 tvg-id="528772" tvg-name="KURD: ZAROK TV FHD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ZAROKTV.png",KURD: ZAROK TV FHD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/528772.ts
+#EXTINF:-1 tvg-id="7622" tvg-name="KURD: KURDISTAN 24" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/KURDISTAN24TV.png",KURD: KURDISTAN 24
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/7622.ts
+#EXTINF:-1 tvg-id="378353" tvg-name="KURD: KURDISTAN 24 HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/KURDISTAN24TV.png",KURD: KURDISTAN 24 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378353.ts
+#EXTINF:-1 tvg-id="8176" tvg-name="KURD: KURDSAT NEWS" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/KURDSATNEWS.png",KURD: KURDSAT NEWS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8176.ts
+#EXTINF:-1 tvg-id="30476" tvg-name="KURD: SAHAR KURDI" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/saharKurdisch.png",KURD: SAHAR KURDI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30476.ts
+#EXTINF:-1 tvg-id="8183" tvg-name="KURD: GALI KURDISTAN" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/GALI%20KURDISTAN.png",KURD: GALI KURDISTAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8183.ts
+#EXTINF:-1 tvg-id="8185" tvg-name="KURD: GEM TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/GEMTV.png",KURD: GEM TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/8185.ts
+#EXTINF:-1 tvg-id="30471" tvg-name="KURD: AVA TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/avaTv.png",KURD: AVA TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30471.ts
+#EXTINF:-1 tvg-id="259127" tvg-name="KURD: AMOZHGARY TV " group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/amozhgaryTV.png",KURD: AMOZHGARY TV 
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/259127.ts
+#EXTINF:-1 tvg-id="259182" tvg-name="KURD: ZED TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/zedTv.png",KURD: ZED TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/259182.ts
+#EXTINF:-1 tvg-id="339765" tvg-name="KURD: TURKMENELI TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/turkmeneliTV.png",KURD: TURKMENELI TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/339765.ts
+#EXTINF:-1 tvg-id="523770" tvg-name="KURD: SURYOYO SAT" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/WIINTERNATIONAL/suryoyo_sat.png",KURD: SURYOYO SAT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/523770.ts
+#EXTINF:-1 tvg-id="459193" tvg-name="KURD: NU TV HD" group-title="KU KURDISH" tvg-logo="",KURD: NU TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/459193.ts
+#EXTINF:-1 tvg-id="339864" tvg-name="KURD: BABYLON TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/logos_a-z/b/babylontv.jpg",KURD: BABYLON TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/339864.ts
+#EXTINF:-1 tvg-id="603882" tvg-name="KURD: DEVER" group-title="KU KURDISH" tvg-logo="",KURD: DEVER
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/603882.ts
+#EXTINF:-1 tvg-id="339814" tvg-name="KURD: LAWAN TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/lawanTV.png",KURD: LAWAN TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/339814.ts
+#EXTINF:-1 tvg-id="339781" tvg-name="KURD: RANYA HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ranya.png",KURD: RANYA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/339781.ts
+#EXTINF:-1 tvg-id="268953" tvg-name="KURD: KURDSHOW" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdShow.png",KURD: KURDSHOW
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/268953.ts
+#EXTINF:-1 tvg-id="378349" tvg-name="KURD: NRT 3 KIDS HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/nrt3kids.png",KURD: NRT 3 KIDS HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378349.ts
+#EXTINF:-1 tvg-id="378348" tvg-name="KURD: NRT 4 HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/nrt4.png",KURD: NRT 4 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378348.ts
+#EXTINF:-1 tvg-id="378344" tvg-name="KURD: AVA ENTERTAINMENT" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/avaEntertaiment.png",KURD: AVA ENTERTAINMENT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378344.ts
+#EXTINF:-1 tvg-id="378330" tvg-name="KURD: RASAN HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/rasanTV.png",KURD: RASAN HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378330.ts
+#EXTINF:-1 tvg-id="378329" tvg-name="KURD: ZED PLUS" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/zedPlus.png",KURD: ZED PLUS
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378329.ts
+#EXTINF:-1 tvg-id="471548" tvg-name="KURD: KIRKUK TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kirkukTV.png",KURD: KIRKUK TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/471548.ts
+#EXTINF:-1 tvg-id="471546" tvg-name="KURD: IRAQIA KURDISH TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/iraqiaKurdishTV.png",KURD: IRAQIA KURDISH TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/471546.ts
+#EXTINF:-1 tvg-id="471484" tvg-name="KURD: BMC HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/bmc.png",KURD: BMC HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/471484.ts
+#EXTINF:-1 tvg-id="378312" tvg-name="KURD: NEWLINE HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/newline.png",KURD: NEWLINE HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378312.ts
+#EXTINF:-1 tvg-id="378311" tvg-name="KURD: NEWLINE2 HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/newline2.png",KURD: NEWLINE2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378311.ts
+#EXTINF:-1 tvg-id="378307" tvg-name="KURD: RENG HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/reng.png",KURD: RENG HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378307.ts
+#EXTINF:-1 tvg-id="378306" tvg-name="KURD: RENG DOCUMENT HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/rengDocument.png",KURD: RENG DOCUMENT HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378306.ts
+#EXTINF:-1 tvg-id="378297" tvg-name="KURD: IRAQIA KURD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/iraqiaKurdishTV.png",KURD: IRAQIA KURD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378297.ts
+#EXTINF:-1 tvg-id="378290" tvg-name="KURD: DIMEN" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/dimen.png",KURD: DIMEN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378290.ts
+#EXTINF:-1 tvg-id="378282" tvg-name="KURD: CIHAN HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/cihan.png",KURD: CIHAN HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378282.ts
+#EXTINF:-1 tvg-id="378279" tvg-name="KURD: ZNAR" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/znar.png",KURD: ZNAR
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378279.ts
+#EXTINF:-1 tvg-id="378273" tvg-name="KURD: TASAWF" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/tasawf.png",KURD: TASAWF
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378273.ts
+#EXTINF:-1 tvg-id="378249" tvg-name="KURD: MINARA TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/minara.png",KURD: MINARA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378249.ts
+#EXTINF:-1 tvg-id="378243" tvg-name="KURD: KOMAL RANYA" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/komalRanya.png",KURD: KOMAL RANYA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378243.ts
+#EXTINF:-1 tvg-id="378239" tvg-name="KURD: SAUDI CH. FOR SUNNAH" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/saudiCHforSunnah.png",KURD: SAUDI CH. FOR SUNNAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378239.ts
+#EXTINF:-1 tvg-id="378233" tvg-name="KURD: U TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/utv.png",KURD: U TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378233.ts
+#EXTINF:-1 tvg-id="378232" tvg-name="KURD: U2 TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/u2TV.png",KURD: U2 TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378232.ts
+#EXTINF:-1 tvg-id="378225" tvg-name="KURD: BARNMAY BARNAMA TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/barnmayBarnamaTV.png",KURD: BARNMAY BARNAMA TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378225.ts
+#EXTINF:-1 tvg-id="378219" tvg-name="KURD: JUDI TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/judiTV.png",KURD: JUDI TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378219.ts
+#EXTINF:-1 tvg-id="378211" tvg-name="KURD: ZAXO" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/zaxo.png",KURD: ZAXO
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378211.ts
+#EXTINF:-1 tvg-id="378196" tvg-name="KURD: BINER" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/binar.png",KURD: BINER
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378196.ts
+#EXTINF:-1 tvg-id="378192" tvg-name="KURD: LD NUJIN" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ldNujin.png",KURD: LD NUJIN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378192.ts
+#EXTINF:-1 tvg-id="378189" tvg-name="KURD: AZARBAYJAN" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/azarbayjan.png",KURD: AZARBAYJAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378189.ts
+#EXTINF:-1 tvg-id="378200" tvg-name="KURD: KURDMAX MUSIC" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxMusic.png",KURD: KURDMAX MUSIC
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378200.ts
+#EXTINF:-1 tvg-id="378187" tvg-name="KURD: KERMANSHAH" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kermanshah.png",KURD: KERMANSHAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378187.ts
+#EXTINF:-1 tvg-id="378261" tvg-name="KURD: JOJO MAMA HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/bask%204k.png",KURD: JOJO MAMA HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378261.ts
+#EXTINF:-1 tvg-id="511362" tvg-name="KURD: BASK 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/bask%204k.png",KURD: BASK 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511362.ts
+#EXTINF:-1 tvg-id="511357" tvg-name="KURD: KANI 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kani4k.png",KURD: KANI 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511357.ts
+#EXTINF:-1 tvg-id="511355" tvg-name="KURD: ZAXO 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/zaxo.png",KURD: ZAXO 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511355.ts
+#EXTINF:-1 tvg-id="511353" tvg-name="KURD: NOOR 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/noor4k.png",KURD: NOOR 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511353.ts
+#EXTINF:-1 tvg-id="511347" tvg-name="KURD: TASAWF 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/tasawf.png",KURD: TASAWF 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511347.ts
+#EXTINF:-1 tvg-id="511345" tvg-name="KURD: ZNAR 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/znar.png",KURD: ZNAR 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511345.ts
+#EXTINF:-1 tvg-id="511339" tvg-name="KURD: AMOZHGARY TV HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/amozhgaryTV.png",KURD: AMOZHGARY TV HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511339.ts
+#EXTINF:-1 tvg-id="511335" tvg-name="KURD: AVA MEDIA" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/avaMedia.png",KURD: AVA MEDIA
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511335.ts
+#EXTINF:-1 tvg-id="511334" tvg-name="KURD: BANGAWAZ" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/bangawaz.png",KURD: BANGAWAZ
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511334.ts
+#EXTINF:-1 tvg-id="511329" tvg-name="KURD: DUHOK TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/duhokTV.png",KURD: DUHOK TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511329.ts
+#EXTINF:-1 tvg-id="511328" tvg-name="KURD: EURO KURD HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/euroKurd.png",KURD: EURO KURD HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511328.ts
+#EXTINF:-1 tvg-id="511327" tvg-name="KURD: BABOLY HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/babollyHD.png",KURD: BABOLY HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511327.ts
+#EXTINF:-1 tvg-id="511326" tvg-name="KURD: DIMEN HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/dimen.png",KURD: DIMEN HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511326.ts
+#EXTINF:-1 tvg-id="511325" tvg-name="KURD: KRD CARTOON 2 HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/krdCartoon2.png",KURD: KRD CARTOON 2 HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511325.ts
+#EXTINF:-1 tvg-id="511313" tvg-name="KURD: MIHRAB" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/minhrab.png",KURD: MIHRAB
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511313.ts
+#EXTINF:-1 tvg-id="511309" tvg-name="KURD: SAHAR TV" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/Sahar_TV.png",KURD: SAHAR TV
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511309.ts
+#EXTINF:-1 tvg-id="511308" tvg-name="KURD: SAUDI SUNNAH" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/saudiCHforSunnah.png",KURD: SAUDI SUNNAH
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511308.ts
+#EXTINF:-1 tvg-id="511304" tvg-name="KURD: ZAROK SORANI" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/ZAROKTV.png",KURD: ZAROK SORANI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511304.ts
+#EXTINF:-1 tvg-id="511303" tvg-name="KURD: ZHYAR" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/zhyar.png",KURD: ZHYAR
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511303.ts
+#EXTINF:-1 tvg-id="511300" tvg-name="KURD: GK SLEMANI" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/gkSlemani.png",KURD: GK SLEMANI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511300.ts
+#EXTINF:-1 tvg-id="511350" tvg-name="KURD: KURD MOVIES 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdMovies4k.png",KURD: KURD MOVIES 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511350.ts
+#EXTINF:-1 tvg-id="511321" tvg-name="KURD: KURDCINEMA ACTION HD2" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdcinemaAction.png",KURD: KURDCINEMA ACTION HD2
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511321.ts
+#EXTINF:-1 tvg-id="511320" tvg-name="KURD: KURDCINEMA ACTION HD3" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdcinemaAction.png",KURD: KURDCINEMA ACTION HD3
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511320.ts
+#EXTINF:-1 tvg-id="511317" tvg-name="KURD: KURDSHOW HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdShow.png",KURD: KURDSHOW HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511317.ts
+#EXTINF:-1 tvg-id="259146" tvg-name="KURD: KURDMAX SHOW" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxShow.png",KURD: KURDMAX SHOW
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/259146.ts
+#EXTINF:-1 tvg-id="339816" tvg-name="KURD: KURDMAX SHOW HD SORANI" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxShow.png",KURD: KURDMAX SHOW HD SORANI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/339816.ts
+#EXTINF:-1 tvg-id="378343" tvg-name="KURD: KURDMAX HD KURMANJI" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxKurmanji.png",KURD: KURDMAX HD KURMANJI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378343.ts
+#EXTINF:-1 tvg-id="378342" tvg-name="KURD: KURDMAX HD SORANI" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxKurmanji.png",KURD: KURDMAX HD SORANI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378342.ts
+#EXTINF:-1 tvg-id="378340" tvg-name="KURD: KURDMAX SHOW HD KURMANJI" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/kurdmaxShow.png",KURD: KURDMAX SHOW HD KURMANJI
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/378340.ts
+#EXTINF:-1 tvg-id="511363" tvg-name="KURD: DUHOK SPORT 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/duhokSport.png",KURD: DUHOK SPORT 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511363.ts
+#EXTINF:-1 tvg-id="511352" tvg-name="KURD: NRT SPORT HD" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/nrtSport.png",KURD: NRT SPORT HD
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511352.ts
+#EXTINF:-1 tvg-id="511349" tvg-name="KURD: SEE SPORT 3 4K" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/seeSport3.png",KURD: SEE SPORT 3 4K
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511349.ts
+#EXTINF:-1 tvg-id="511330" tvg-name="KURD: DASINYA SPORT" group-title="KU KURDISH" tvg-logo="http://sltv-icon.cms-s.com/logo/KURDISH/dasinyaSport.png",KURD: DASINYA SPORT
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/511330.ts
+#EXTINF:-1 tvg-id="30319" tvg-name="AF: SUDAN" group-title="SU SUDAN" tvg-logo="http://sltv-icon.cms-s.com/logo/SUDAN/sudan.png",AF: SUDAN
+http://ip.sltv.be:8080/live/AWjTKL1nSe/iRfdAYBvnJ/30319.ts
